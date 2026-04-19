@@ -14,27 +14,21 @@
   --blue:#4a6b8a;--bbg:#e3ecf3;
   --purple:#7a5c8a;--pbg:#f0e8f3;
   --yellow:#b8941f;--ybg:#f8f3e0;
-  --star:#f0a500;
+  --star:#f0a500;--red:#c0392b;--rbg:#fdecea;
 }
 body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.5;padding:12px;max-width:860px;margin:0 auto}
 h1{font-family:'DM Serif Display',serif;font-size:22px;text-align:center;color:var(--accent);margin-bottom:2px}
 .sub{text-align:center;color:var(--muted);font-size:11px;margin-bottom:14px}
-
-/* SETUP BANNER */
-#setup-banner{background:#fff3cd;border:2px solid #f0a500;border-radius:10px;padding:14px;margin-bottom:14px}
-#setup-banner h3{color:#7a5200;font-size:14px;margin-bottom:8px}
-#setup-banner ol{padding-left:18px;font-size:12px;color:#5a3c00;line-height:2}
+#setup-banner{background:#fff3cd;border:2px solid #f0a500;border-radius:10px;padding:12px;margin-bottom:12px}
+#setup-banner h3{color:#7a5200;font-size:13px;margin-bottom:6px}
+#setup-banner ol{padding-left:16px;font-size:12px;color:#5a3c00;line-height:2}
 #setup-banner code{background:#ffeaa0;padding:1px 5px;border-radius:3px;font-family:monospace;font-size:11px}
 .setup-done{background:#e8f5e9;border-color:var(--green)}
 .setup-done h3{color:var(--green)}
-
-/* GRID */
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
 .stat{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:8px;text-align:center}
 .stat .n{font-family:'DM Serif Display',serif;font-size:20px;color:var(--accent)}
 .stat .l{font-size:10px;color:var(--muted)}
-
-/* CALLOUT */
 .fix-box{background:#fff3e0;border-left:4px solid #e67e22;border-radius:0 8px 8px 0;padding:10px 12px;margin-bottom:12px;font-size:12px;color:#7d4c0a}
 .fix-box b{color:#5a3200;display:block;margin-bottom:4px;font-size:13px}
 .fix-box ul{padding-left:14px;margin-top:4px}
@@ -42,8 +36,6 @@ h1{font-family:'DM Serif Display',serif;font-size:22px;text-align:center;color:v
 .info{background:var(--bbg);border-left:3px solid var(--blue);border-radius:0 6px 6px 0;padding:7px 10px;font-size:12px;color:#2c4a6a;margin:6px 0}
 .warn{background:var(--ybg);border-left:3px solid var(--yellow);border-radius:0 6px 6px 0;padding:6px 9px;font-size:11px;color:#7a6030;margin:5px 0}
 .pbox{background:var(--gbg);border-radius:8px;padding:7px 12px;font-size:12px;color:var(--green);margin:8px 0;font-weight:600}
-
-/* DAY */
 .day{margin-bottom:12px;border-radius:12px;overflow:hidden;border:1px solid var(--border);background:var(--card)}
 .dh{padding:10px 14px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;user-select:none}
 .dh:hover{background:#f9f6f2}
@@ -52,24 +44,23 @@ h1{font-family:'DM Serif Display',serif;font-size:22px;text-align:center;color:v
 .dh.open .arr{transform:rotate(180deg)}
 .db{display:none;padding:0 12px 14px;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .db.show{display:block}
-
-/* MEAL LABELS */
 .ml{font-weight:700;font-size:12px;margin:12px 0 5px;padding:4px 9px;border-radius:6px;display:inline-block}
 .mlb{background:var(--ybg);color:var(--yellow)}
 .mll{background:var(--gbg);color:var(--green)}
 .mld{background:var(--bbg);color:var(--blue)}
 .mlp{background:var(--pbg);color:var(--purple)}
 .mls{background:var(--al);color:var(--accent)}
+.mldessert{background:#fce4ec;color:#c2185b}
+.mldry{background:#f3e5f5;color:#7b1fa2}
 .tag{font-size:10px;background:#f0ede8;color:var(--muted);padding:1px 6px;border-radius:10px;margin-left:5px;font-weight:500}
 .rtag{font-size:10px;background:var(--bbg);color:var(--blue);padding:1px 6px;border-radius:10px;margin-left:5px;font-weight:700}
-
-/* TABLES */
 table{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:8px}
 thead th{background:#f5f2ed;text-align:left;padding:5px 7px;font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.3px;color:var(--muted);border-bottom:2px solid var(--border)}
 tbody td{padding:5px 7px;border-bottom:1px solid #f0ede8;vertical-align:top;word-break:break-word}
 tr:last-child td{border-bottom:none}
 tr.tot td{background:#fef8f0;font-weight:700;color:var(--accent);border-top:2px solid var(--accent);border-bottom:none;font-size:12px}
 tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
+tr.chk td{background:#f0fff4;font-size:11px;color:var(--green)}
 .sn{background:var(--accent);color:#fff;width:19px;height:19px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:10px;font-weight:700}
 .fh{color:#c0392b;font-weight:600}.fm{color:#c87a2a;font-weight:600}.fl{color:var(--green);font-weight:600}
 .bb{background:#fce8e8;color:#c0392b;font-size:10px;padding:1px 5px;border-radius:4px;font-weight:600}
@@ -80,8 +71,7 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
 .sh h4{font-size:13px;font-weight:700}
 .tb{background:var(--accent);color:#fff;font-size:11px;font-weight:700;padding:2px 8px;border-radius:12px;white-space:nowrap}
 .scat{font-weight:700;font-size:13px;color:var(--purple);margin:10px 0 4px;border-bottom:2px solid var(--pbg);padding-bottom:2px}
-
-/* FEEDBACK WIDGET */
+/* FEEDBACK */
 .fb-wrap{border:1px solid var(--border);border-radius:10px;margin:10px 0;overflow:hidden;background:#fdfcfb}
 .fb-toggle{padding:8px 12px;cursor:pointer;display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--blue);background:var(--bbg);user-select:none}
 .fb-toggle:hover{background:#d8e8f3}
@@ -109,15 +99,43 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
 .fb-item-comment{font-size:12px;color:var(--muted);line-height:1.4}
 .fb-empty{font-size:12px;color:var(--muted);text-align:center;padding:8px}
 .sync-status{font-size:10px;color:var(--muted);text-align:right;margin-top:4px;height:14px}
-.sync-ok{color:var(--green)}
-.sync-err{color:#c0392b}
-
+.sync-ok{color:var(--green)}.sync-err{color:#c0392b}
+/* SUMMARY */
+.sum-dish{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:10px;margin-bottom:8px}
+.sum-hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.sum-name{font-weight:700;font-size:13px}
+.sum-stars{color:var(--star);font-size:16px}
+.sum-avg{font-size:11px;color:var(--muted);margin-left:6px}
+.sum-comments{font-size:11px;color:var(--muted);line-height:1.6}
+.sum-comments span{display:block;padding:2px 0;border-bottom:1px solid #f0ede8}
+.sum-comments span:last-child{border-bottom:none}
+.sum-suggest{background:var(--gbg);border-radius:6px;padding:6px 9px;font-size:11px;color:var(--green);margin-top:6px;font-weight:600}
+.sum-nodata{text-align:center;color:var(--muted);font-size:13px;padding:20px}
+.rating-bar{display:flex;align-items:center;gap:6px;margin:2px 0}
+.rating-bar .bar{height:6px;border-radius:3px;background:var(--star);min-width:4px}
+.rating-bar .barlabel{font-size:10px;color:var(--muted);white-space:nowrap}
+/* DESSERT / DRY FRUITS */
+.dessert-row{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.dfruit{background:#fce4ec;border-radius:8px;padding:6px 10px;font-size:12px;color:#c2185b;font-weight:600;display:flex;align-items:center;gap:5px}
+.dfruit.grapes{background:#ede7f6;color:#7b1fa2}
+.dfruit.wm{background:#e8f5e9;color:#2e7d32}
+.dfruit.dry{background:#fff8e1;color:#f57f17}
+/* FINAL NOTES */
+.note-section{background:var(--card);border-radius:10px;border:1px solid var(--border);padding:14px;margin-bottom:12px}
+.note-section h3{font-family:'DM Serif Display',serif;font-size:16px;color:var(--accent);margin-bottom:10px}
+.note-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.note-item{background:var(--bg);border-radius:8px;padding:8px 10px;font-size:12px}
+.note-item h4{font-size:11px;font-weight:700;color:var(--purple);text-transform:uppercase;letter-spacing:.4px;margin-bottom:4px}
+.note-item p,.note-item li{color:var(--muted);line-height:1.6}
+.note-item ul{padding-left:14px}
 @media(max-width:600px){
   table{font-size:11px}
   thead th,tbody td{padding:4px 5px}
   .sh{flex-direction:column;align-items:flex-start}
   h1{font-size:18px}
   .star{font-size:28px}
+  .note-grid{grid-template-columns:1fr}
+  .g2{grid-template-columns:1fr 1fr}
 }
 </style>
 </head>
@@ -126,37 +144,32 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
 <h1>🍛 Weekly Meal Plan</h1>
 <p class="sub">South Indian / Kerala • More Masala • Cook Once → Reheat Evening</p>
 
-<!-- SETUP BANNER -->
 <div id="setup-banner">
   <h3>⚙️ Setup Sharing (One Time — 3 Steps)</h3>
   <ol>
-    <li>Go to <strong>jsonbin.io</strong> → Sign up free (no credit card)</li>
-    <li>Click <strong>API Keys</strong> → Copy your <strong>Master Key</strong></li>
-    <li>Click <strong>Bins → Create Bin</strong> → paste <code>{"dishes":{}}</code> → Save → Copy the <strong>Bin ID</strong></li>
-    <li>Open this HTML file in a text editor → find <code>69e4946aaaba88219715399e</code> and <code>$2a$10$e/qzkrAMt3t5goFP4nwnG.7r6ym.tngPcvSxErCSbj6Tc5gPxALqS</code> → replace with your values → Save</li>
-    <li>Upload to <strong>netlify.com</strong> → drag &amp; drop the HTML file → get your shareable link!</li>
+    <li>Go to <strong>jsonbin.io</strong> → Sign up free → API Keys → Copy <strong>Master Key</strong></li>
+    <li>Bins → Create Bin → paste <code>{"dishes":{}}</code> → Save → Copy <strong>Bin ID</strong></li>
+    <li>Open this file in text editor → replace <code>69e4946aaaba88219715399e</code> &amp; <code>YOUR_API_KEY</code> → Save → Upload to Vercel</li>
   </ol>
-  <div style="margin-top:8px;font-size:11px;color:#7a5200">
-    ✅ Until then: feedback saves on THIS device only (localStorage). No data lost on refresh.
-  </div>
+  <div style="margin-top:6px;font-size:11px;color:#7a5200">✅ Until configured: feedback saves on this device only. No data lost on refresh.</div>
 </div>
 
 <div class="g2">
   <div class="stat"><div class="n">1.5kg</div><div class="l">Chicken</div></div>
   <div class="stat"><div class="n">2×</div><div class="l">Masala vs last week</div></div>
   <div class="stat"><div class="n">1×/day</div><div class="l">Cook → Reheat</div></div>
-  <div class="stat"><div class="n">11 dishes</div><div class="l">Rate each one</div></div>
+  <div class="stat"><div class="n">11 dishes</div><div class="l">Rate each</div></div>
 </div>
 
 <div class="fix-box">
   <b>🔥 Masala Fix This Week</b>
   <ul>
-    <li><b>Raw onion shrinks 60%</b> — 300g raw → 120g cooked. Always use more raw.</li>
+    <li><b>Raw onion shrinks 60%</b> — 300g raw → 120g cooked. Always use MORE.</li>
     <li>All masala powder quantities doubled vs last week</li>
-    <li>Fresh ground paste for chicken curry (onion+ginger+garlic+fennel blended)</li>
+    <li>Fresh ground paste for chicken curry — blended smooth</li>
     <li>Kashmiri chilli powder in every dish — deep red color, mild heat</li>
     <li>Ghee finish on every rice dish — fat carries flavor</li>
-    <li>Cook masala till oil separates — raw spice taste = undercooked</li>
+    <li>Cook masala till oil separates — raw spice = undercooked</li>
   </ul>
 </div>
 
@@ -167,46 +180,53 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
     <div class="info">✅ Already have: 3 tomatoes, 3 capsicum, curry leaves, beans 100g, carrot 1, corn 2</div>
     <div class="scat">Protein</div>
     <table><thead><tr><th>Item</th><th>Qty</th><th>Used for</th></tr></thead><tbody>
-      <tr><td>Chicken (curry cut)</td><td><b>1.5kg</b></td><td>1kg Sunday curry + 500g Thursday biryani</td></tr>
-      <tr><td>Eggs</td><td><b>12</b></td><td>Boiled eggs all week + paddu</td></tr>
+      <tr><td>Chicken (curry cut)</td><td><b>1.5kg</b></td><td>1kg Sun curry | 500g Thu biryani</td></tr>
+      <tr><td>Eggs</td><td><b>12</b></td><td>10 boiled Sun + 2 extra</td></tr>
     </tbody></table>
     <div class="scat">Dairy</div>
-    <table><thead><tr><th>Item</th><th>Qty</th></tr></thead><tbody>
-      <tr><td>Curd</td><td>500g</td></tr>
-      <tr><td>Ghee</td><td><b>150g</b> (key fix)</td></tr>
-      <tr><td>Butter</td><td>50g</td></tr>
-      <tr><td>Coconut milk</td><td>200ml (for curry)</td></tr>
+    <table><thead><tr><th>Item</th><th>Qty</th><th>Used for</th></tr></thead><tbody>
+      <tr><td>Curd</td><td><b>700g</b></td><td>400g buttermilk prep + 200g marinades + 100g raita</td></tr>
+      <tr><td>Ghee</td><td><b>150g</b></td><td>All rice dishes (key fix)</td></tr>
+      <tr><td>Butter</td><td><b>50g</b></td><td>Dosa tava</td></tr>
+      <tr><td>Coconut milk</td><td><b>200ml</b></td><td>Sunday curry</td></tr>
     </tbody></table>
-    <div class="scat">Grains</div>
-    <table><thead><tr><th>Item</th><th>Qty</th></tr></thead><tbody>
-      <tr><td>Rice (regular)</td><td>1.5kg</td></tr>
-      <tr><td>Basmati / Seeraga samba</td><td>500g (biryani)</td></tr>
-      <tr><td>Urad dal</td><td>300g</td></tr>
-      <tr><td>Toor dal</td><td>200g</td></tr>
-      <tr><td>Rice flour</td><td>300g</td></tr>
-      <tr><td>Idli batter (ready)</td><td>750ml</td></tr>
+    <div class="scat">Grains & Batter</div>
+    <table><thead><tr><th>Item</th><th>Qty</th><th>Used for</th></tr></thead><tbody>
+      <tr><td>Idli rice</td><td><b>500g</b></td><td>300g idli batter (Mon) + 200g neer dosa soak (Wed)</td></tr>
+      <tr><td>Urad dal</td><td><b>200g</b></td><td>100g idli batter + 100g dosa batter (Tue/Fri)</td></tr>
+      <tr><td>Basmati / Seeraga samba</td><td><b>500g</b></td><td>Thu biryani</td></tr>
+      <tr><td>Rice (regular)</td><td><b>1.5kg</b></td><td>Mon/Wed/Thu/Fri meals</td></tr>
+      <tr><td>Toor dal</td><td><b>200g</b></td><td>Fri dal</td></tr>
     </tbody></table>
     <div class="scat">Vegetables to Buy</div>
+    <table><thead><tr><th>Item</th><th>Qty</th></tr></thead><tbody>
+      <tr><td>Onion</td><td><b>1.2kg</b></td></tr>
+      <tr><td>Ginger</td><td>100g</td></tr>
+      <tr><td>Garlic</td><td>100g</td></tr>
+      <tr><td>Green chilli</td><td>100g</td></tr>
+      <tr><td>Tomatoes (extra)</td><td>600g (6 more)</td></tr>
+      <tr><td>Coriander leaves</td><td>4 bunches</td></tr>
+      <tr><td>Mint</td><td>2 bunches</td></tr>
+      <tr><td>Lemon</td><td>6</td></tr>
+      <tr><td>Green peas</td><td>150g (Tue pulao)</td></tr>
+    </tbody></table>
+    <div class="scat">Fruits & Dry Fruits</div>
     <table><thead><tr><th>Item</th><th>Qty</th><th>Used for</th></tr></thead><tbody>
-      <tr><td>Onion</td><td><b>1.2kg</b></td><td>All dishes — biggest item</td></tr>
-      <tr><td>Ginger</td><td>100g</td><td>GG paste (Sunday)</td></tr>
-      <tr><td>Garlic</td><td>100g</td><td>GG paste (Sunday)</td></tr>
-      <tr><td>Green chilli</td><td>100g</td><td>All dishes</td></tr>
-      <tr><td>Tomatoes (extra)</td><td>600g (6 more)</td><td>Wed tomato rice + Thu biryani + Fri dal</td></tr>
-      <tr><td>Coriander leaves</td><td>4 bunches</td><td>Garnish everything</td></tr>
-      <tr><td>Mint</td><td>2 bunches</td><td>Curry, biryani, pulao</td></tr>
-      <tr><td>Lemon</td><td>6</td><td>Various</td></tr>
-      <tr><td>Green peas</td><td>150g</td><td>Tuesday pulao</td></tr>
+      <tr><td>Banana</td><td><b>12</b></td><td>Daily dessert (2 per day × 6 days)</td></tr>
+      <tr><td>Watermelon</td><td><b>1 small cut box</b></td><td>3 evenings dessert</td></tr>
+      <tr><td>Grapes</td><td><b>300g</b></td><td>2 evenings dessert</td></tr>
+      <tr><td>Badam (almonds)</td><td><b>100g</b></td><td>10 pcs daily morning</td></tr>
+      <tr><td>Kismis (raisins)</td><td><b>100g</b></td><td>15 pcs daily morning</td></tr>
     </tbody></table>
     <div class="scat">Spices — Key Fix</div>
-    <table><thead><tr><th>Item</th><th>Qty</th><th>Why</th></tr></thead><tbody>
-      <tr><td><b>Kashmiri chilli powder</b></td><td><b>100g</b></td><td>Color + mild heat — use in EVERY dish</td></tr>
-      <tr><td>Coriander powder</td><td>100g</td><td>Body + earthiness</td></tr>
-      <tr><td>Garam masala</td><td>50g</td><td>Curry + biryani</td></tr>
-      <tr><td>Biryani masala</td><td>50g</td><td>Thursday</td></tr>
-      <tr><td>Fennel seeds</td><td>30g</td><td>Curry paste</td></tr>
-      <tr><td>Black pepper whole</td><td>20g</td><td>Chicken curry</td></tr>
-      <tr><td>Whole spices combo</td><td>1 pack</td><td>Bay, cardamom, cloves, cinnamon, star anise</td></tr>
+    <table><thead><tr><th>Item</th><th>Qty</th></tr></thead><tbody>
+      <tr><td><b>Kashmiri chilli powder</b></td><td><b>100g</b></td></tr>
+      <tr><td>Coriander powder</td><td>100g</td></tr>
+      <tr><td>Garam masala</td><td>50g</td></tr>
+      <tr><td>Biryani masala</td><td>50g</td></tr>
+      <tr><td>Fennel seeds</td><td>30g</td></tr>
+      <tr><td>Black pepper whole</td><td>20g</td></tr>
+      <tr><td>Whole spices combo</td><td>1 pack (bay, cardamom, cloves, cinnamon, star anise)</td></tr>
     </tbody></table>
     <div class="scat">Pantry</div>
     <table><thead><tr><th>Item</th><th>Qty</th></tr></thead><tbody>
@@ -214,60 +234,129 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
       <tr><td>Cashews</td><td>50g</td></tr>
       <tr><td>Tamarind</td><td>50g</td></tr>
       <tr><td>Appalam / Papad</td><td>1 pack</td></tr>
-      <tr><td>Sesame oil</td><td>100ml (dosa tava)</td></tr>
+      <tr><td>Sesame oil</td><td>100ml</td></tr>
     </tbody></table>
   </div>
 </div>
 
 <!-- ============ SUNDAY ============ -->
 <div class="day">
-  <div class="dh open" onclick="toggleDay(this)"><h2>🟠 Sunday — Prep + Chicken Curry</h2><span class="arr">▼</span></div>
+  <div class="dh open" onclick="toggleDay(this)"><h2>🟠 Sunday — Full Prep + Chicken Curry</h2><span class="arr">▼</span></div>
   <div class="db show">
-    <div class="pbox">👥 All meals: 3 people</div>
-    <div class="warn">⏱ Sunday does ALL heavy lifting. Monday = zero cooking.</div>
+    <div class="pbox">👥 All meals: 3 people | Sunday prep sets up the ENTIRE week</div>
 
-    <div class="ml mlp">🔧 Prep (do before cooking)</div>
-    <div class="sh"><h4>Step 1 — GG Paste</h4><span class="tb">⏱ 10 min</span></div>
+    <!-- SUNDAY MASTER PREP CHECKLIST -->
+    <div class="ml mlp">🔧 Sunday Master Pre-Preparation</div>
+    <div class="info">Do all prep BEFORE cooking. Sequence below saves maximum time. Total prep: ~60 min.</div>
+    <table><thead><tr><th>Order</th><th>Task</th><th>Time</th><th>Notes</th></tr></thead><tbody>
+      <tr><td><span class="sn">1</span></td><td>Soak idli rice + urad dal for batter</td><td class="tt">2 min</td><td>Do first — needs 4+ hrs soaking</td></tr>
+      <tr><td><span class="sn">2</span></td><td>Soak neer dosa rice</td><td class="tt">2 min</td><td>Separate bowl — needs 4+ hrs</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Soak urad dal for Tuesday dosa</td><td class="tt">1 min</td><td>Overnight soak → grind Monday evening</td></tr>
+      <tr><td><span class="sn">4</span></td><td>Boil 10 eggs</td><td class="tt">15 min</td><td>While eggs boil → do steps 5–7</td></tr>
+      <tr><td><span class="sn">5</span></td><td>Make GG paste</td><td class="tt">10 min</td><td>Parallel while eggs boil on big burner</td></tr>
+      <tr><td><span class="sn">6</span></td><td>Make buttermilk — store in fridge</td><td class="tt">5 min</td><td>Parallel — no flame</td></tr>
+      <tr><td><span class="sn">7</span></td><td>Cut all vegetables — store in fridge</td><td class="tt">15 min</td><td>After eggs off, do cutting</td></tr>
+      <tr><td><span class="sn">8</span></td><td>Marinate biryani chicken (Thursday)</td><td class="tt">8 min</td><td>Goes to fridge till Thu</td></tr>
+      <tr><td><span class="sn">9</span></td><td>Marinate curry chicken (Sunday)</td><td class="tt">5 min</td><td>Rest 20 min then cook</td></tr>
+      <tr><td><span class="sn">10</span></td><td>Grind batter (idli + neer dosa)</td><td class="tt">10 min</td><td>After 4+ hrs soak</td></tr>
+      <tr class="tot"><td></td><td colspan="2">TOTAL PREP TIME</td><td>~60 min</td></tr>
+    </tbody></table>
+
+    <!-- STEP 1: EGG BOILING -->
+    <div class="sh"><h4>Step 1 — Boil 10 Eggs (with peel test)</h4><span class="tb">⏱ 15 min</span></div>
+    <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
+      <tr><td><span class="sn">1</span></td><td>Boil water</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>1.5 litre water</td><td class="tt">3 min</td></tr>
+      <tr><td><span class="sn">2</span></td><td>Gently lower eggs with spoon</td><td><span class="bb">Big</span></td><td><span class="fl">Low</span></td><td>10 eggs</td><td class="tt">10 min</td></tr>
+      <tr class="chk"><td>✅</td><td colspan="4"><b>PEEL TEST at 10 min:</b> Remove 1 egg → cold water 30 sec → peel → cut in half. Yolk must be fully set (no jelly/orange center). If jelly inside → cook 2 more min. Only then remove all eggs.</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Off → transfer ALL eggs to cold water bowl</td><td><span class="bn">None</span></td><td>—</td><td>Fill bowl with cold water + 5 ice cubes or 3 cold water changes</td><td class="tt">3 min</td></tr>
+      <tr><td><span class="sn">4</span></td><td>Store in fridge (unpeeled — keeps 5 days)</td><td><span class="bn">None</span></td><td>—</td><td>—</td><td>—</td></tr>
+      <tr class="tot"><td></td><td colspan="4">TOTAL</td><td>15–17 min</td></tr>
+    </tbody></table>
+
+    <!-- STEP 2: GG PASTE -->
+    <div class="sh"><h4>Step 2 — GG Paste (use all week)</h4><span class="tb">⏱ 10 min</span></div>
     <table><thead><tr><th>#</th><th>Action</th><th>Qty</th></tr></thead><tbody>
-      <tr><td><span class="sn">1</span></td><td>Peel ginger + garlic → blend smooth</td><td>100g ginger, 100g garlic, 30ml water</td></tr>
-      <tr><td><span class="sn">2</span></td><td>Store in small box → fridge. Use all week.</td><td>—</td></tr>
+      <tr><td><span class="sn">1</span></td><td>Peel ginger + garlic</td><td>100g ginger, 100g garlic</td></tr>
+      <tr><td><span class="sn">2</span></td><td>Blend smooth with water</td><td>30ml water</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Store in small airtight box → fridge. Keeps 7 days.</td><td>—</td></tr>
       <tr class="tot"><td></td><td>TOTAL (no flame)</td><td>10 min</td></tr>
     </tbody></table>
 
-    <div class="sh"><h4>Step 2 — Boil 10 Eggs</h4><span class="tb">⏱ 15 min</span></div>
-    <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Time</th></tr></thead><tbody>
-      <tr><td><span class="sn">1</span></td><td>Boil 1.5L water</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td class="tt">3 min</td></tr>
-      <tr><td><span class="sn">2</span></td><td>Add 10 eggs gently</td><td><span class="bb">Big</span></td><td><span class="fl">Low</span></td><td class="tt">10 min</td></tr>
-      <tr><td><span class="sn">3</span></td><td>Off → cold water → fridge</td><td><span class="bn">None</span></td><td>—</td><td class="tt">2 min</td></tr>
-      <tr class="tot"><td></td><td colspan="3">TOTAL</td><td>15 min</td></tr>
+    <!-- STEP 3: BUTTERMILK PREP -->
+    <div class="sh"><h4>Step 3 — Buttermilk Prep (Mon to Thu supply)</h4><span class="tb">⏱ 5 min</span></div>
+    <div class="info">Make 4 days supply. Store in fridge. Grab and drink — no prep needed weekdays.</div>
+    <table><thead><tr><th>#</th><th>Action</th><th>Qty</th></tr></thead><tbody>
+      <tr><td><span class="sn">1</span></td><td>Whisk curd smooth</td><td>400g curd</td></tr>
+      <tr><td><span class="sn">2</span></td><td>Add cold water — whisk well</td><td>800ml cold water</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Add salt + roasted jeera powder</td><td>4g salt, 3g jeera powder</td></tr>
+      <tr><td><span class="sn">4</span></td><td>Optional: add 5 curry leaves + green chilli paste for masala chaas</td><td>—</td></tr>
+      <tr><td><span class="sn">5</span></td><td>Pour into 2 bottles (600ml each) → fridge</td><td>Total ~1.2 litre</td></tr>
+      <tr class="tot"><td></td><td>TOTAL (no flame)</td><td>5 min</td></tr>
+    </tbody></table>
+    <table><thead><tr><th>Bottle</th><th>Use Day</th><th>Qty per serving</th></tr></thead><tbody>
+      <tr><td>Bottle 1 (600ml)</td><td>Monday + Tuesday mid-morning</td><td>200ml per person</td></tr>
+      <tr><td>Bottle 2 (600ml)</td><td>Wednesday + Thursday mid-morning</td><td>200ml per person</td></tr>
     </tbody></table>
 
-    <div class="sh"><h4>Step 3 — Marinate Biryani Chicken (Thursday)</h4><span class="tb">⏱ 8 min</span></div>
+    <!-- STEP 4: VEGETABLE CUTTING PREPLAN -->
+    <div class="sh"><h4>Step 4 — Cut All Vegetables (Week Supply)</h4><span class="tb">⏱ 15 min</span></div>
+    <div class="info">Cut everything Sunday. Store in labelled containers in fridge. Weekdays = grab and cook.</div>
+    <table><thead><tr><th>Vegetable</th><th>Raw Qty</th><th>Cut Style</th><th>Container</th><th>Use Day</th></tr></thead><tbody>
+      <tr><td>Onion (sliced)</td><td>400g (4 onions)</td><td>Thin slices</td><td>Ziplock A</td><td>Sun curry + Thu biryani birista</td></tr>
+      <tr><td>Onion (diced)</td><td>400g (4 onions)</td><td>Fine dice</td><td>Ziplock B</td><td>Tue pulao + Wed tomato rice + Fri dal</td></tr>
+      <tr><td>Onion (fine for batter)</td><td>80g (1 small)</td><td>Very fine chop</td><td>Ziplock C</td><td>Thu paddu batter</td></tr>
+      <tr><td>Tomatoes</td><td>400g (4 tomatoes from stock + bought)</td><td>Rough chop</td><td>Box 1</td><td>Sun curry + Thu biryani + Fri dal</td></tr>
+      <tr><td>Capsicum</td><td>3 (from stock)</td><td>Cubes 1.5cm</td><td>Ziplock D</td><td>Tue pulao (1) + Wed rice (1) + Fri veg (1)</td></tr>
+      <tr><td>Beans</td><td>100g (from stock)</td><td>1cm chop</td><td>Box 2</td><td>Tue pulao (all)</td></tr>
+      <tr><td>Carrot</td><td>1 (from stock ~100g)</td><td>Small cubes</td><td>Box 2</td><td>Tue pulao (all)</td></tr>
+      <tr><td>Green chilli</td><td>60g</td><td>Slit or chop</td><td>Ziplock E</td><td>All week</td></tr>
+      <tr><td>Coriander leaves</td><td>2 bunches</td><td>Rough chop</td><td>Box 3 (with damp paper)</td><td>All week garnish</td></tr>
+      <tr><td>Mint leaves</td><td>1 bunch</td><td>Pick leaves</td><td>Box 4</td><td>Curry + biryani + pulao</td></tr>
+      <tr class="tot"><td colspan="4">TOTAL (no flame)</td><td>15 min</td></tr>
+    </tbody></table>
+    <div class="warn">💡 Label each box/ziplock with use-day. Keeps 4–5 days in fridge. Don't cut corn — do fresh Friday.</div>
+
+    <!-- STEP 5: BATTER SOAKING -->
+    <div class="sh"><h4>Step 5 — Soak Batter Ingredients</h4><span class="tb">⏱ 5 min</span></div>
+    <table><thead><tr><th>Bowl</th><th>Ingredient</th><th>Qty</th><th>Soak Time</th><th>Purpose</th></tr></thead><tbody>
+      <tr><td>Bowl A</td><td>Idli rice</td><td><b>300g</b></td><td>5–6 hrs</td><td>Mon idli batter</td></tr>
+      <tr><td>Bowl A (separate)</td><td>Urad dal</td><td><b>100g</b></td><td>5–6 hrs</td><td>Mon idli batter (soak separately, grind together)</td></tr>
+      <tr><td>Bowl B</td><td>Raw rice (neer dosa)</td><td><b>200g</b></td><td>5–6 hrs</td><td>Wed neer dosa — grind Wed morning, NO flour</td></tr>
+      <tr><td>Bowl C</td><td>Urad dal (dosa)</td><td><b>150g</b></td><td>Overnight</td><td>Tue urad dosa — grind Mon evening</td></tr>
+      <tr class="tot"><td colspan="4">TOTAL (no flame)</td><td>5 min</td></tr>
+    </tbody></table>
+
+    <!-- STEP 6: GRIND BATTER (after 5 hrs soak) -->
+    <div class="sh"><h4>Step 6 — Grind Idli Batter + Neer Dosa Batter (after 5 hrs)</h4><span class="tb">⏱ 10 min</span></div>
+    <table><thead><tr><th>#</th><th>Action</th><th>Qty</th><th>Store</th></tr></thead><tbody>
+      <tr><td><span class="sn">1</span></td><td>Grind soaked idli rice + urad dal smooth</td><td>300g rice + 100g dal → ~700ml batter</td><td>Batter box → fridge. Ferments overnight. Use Monday.</td></tr>
+      <tr><td><span class="sn">2</span></td><td>Grind soaked neer dosa rice with water — very thin, watery</td><td>200g rice + 400ml water → thin batter</td><td>Bottle → fridge. Use Wednesday. NO flour needed.</td></tr>
+      <tr class="tot"><td></td><td colspan="2">TOTAL</td><td>10 min</td></tr>
+    </tbody></table>
+    <div class="warn">🔑 Neer dosa: Rice is soaked and ground fresh — NOT rice flour. Grinding gives much better texture and taste.</div>
+
+    <!-- STEP 7: CHICKEN MARINATION -->
+    <div class="sh"><h4>Step 7 — Marinate Biryani Chicken (Thursday)</h4><span class="tb">⏱ 8 min</span></div>
     <table><thead><tr><th>Ingredient</th><th>Qty</th></tr></thead><tbody>
-      <tr><td>Chicken</td><td>500g</td></tr>
+      <tr><td>Chicken curry cut</td><td>500g</td></tr>
       <tr><td>Curd</td><td>80g</td></tr>
-      <tr><td>GG paste</td><td>25g</td></tr>
+      <tr><td>GG paste (step 2)</td><td>25g</td></tr>
       <tr><td>Kashmiri chilli pwd</td><td>12g</td></tr>
       <tr><td>Coriander pwd</td><td>8g</td></tr>
       <tr><td>Garam masala</td><td>5g</td></tr>
       <tr><td>Turmeric</td><td>4g</td></tr>
       <tr><td>Salt</td><td>8g</td></tr>
       <tr><td>Lemon juice</td><td>15ml</td></tr>
-      <tr><td colspan="2">Mix → separate box → fridge (keeps till Thursday)</td></tr>
+      <tr><td colspan="2">Mix → separate airtight box → fridge. Keeps till Thursday.</td></tr>
       <tr class="tot"><td>TOTAL (no flame)</td><td>8 min</td></tr>
     </tbody></table>
 
-    <div class="sh"><h4>Step 4 — Soak Urad Dal (for Tuesday)</h4><span class="tb">⏱ 2 min</span></div>
-    <table><thead><tr><th>#</th><th>Action</th><th>Qty</th></tr></thead><tbody>
-      <tr><td><span class="sn">1</span></td><td>Soak urad dal overnight → grind Monday evening</td><td>250g urad dal</td></tr>
-      <tr class="tot"><td></td><td>TOTAL (no flame)</td><td>2 min</td></tr>
-    </tbody></table>
+    <!-- SUNDAY CHICKEN CURRY -->
+    <div class="ml mll">🍗 Chicken Curry (1kg — Sun dinner + Mon full day)</div>
+    <div class="info"><b>7 portions total.</b> Fresh masala paste + doubled spices + coconut milk = rich flavor.</div>
 
-    <div class="ml mll">🍗 Chicken Curry (1kg — Sun dinner + Mon lunch + Mon dinner)</div>
-    <div class="info"><b>7 portions total.</b> Fresh masala paste + doubled spices + coconut milk finish = rich flavor.</div>
-
-    <div class="sh"><h4>Part A — Fresh Masala Paste</h4><span class="tb">⏱ 5 min</span></div>
-    <div class="warn">🔑 This paste is the secret to rich curry. Blend completely smooth.</div>
+    <div class="sh"><h4>Part A — Fresh Masala Paste (KEY STEP)</h4><span class="tb">⏱ 5 min</span></div>
+    <div class="warn">🔑 Blend completely smooth. No chunks. This paste is 50% of the curry's flavor.</div>
     <table><thead><tr><th>Ingredient</th><th>Qty</th></tr></thead><tbody>
       <tr><td>Onion (rough chop)</td><td>150g</td></tr>
       <tr><td>Ginger</td><td>20g</td></tr>
@@ -275,7 +364,6 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
       <tr><td>Green chilli</td><td>4 pcs</td></tr>
       <tr><td>Fennel seeds</td><td>8g</td></tr>
       <tr><td>Water</td><td>40ml</td></tr>
-      <tr><td colspan="2">Blend smooth. Keep aside.</td></tr>
     </tbody></table>
 
     <div class="sh"><h4>Part B — Marinade (rest 20–30 min)</h4><span class="tb">⏱ 5 min</span></div>
@@ -289,48 +377,41 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
     </tbody></table>
 
     <div class="sh"><h4>Part C — Cook Curry</h4><span class="tb">⏱ 50 min</span></div>
-    <div class="warn">🔑 Onion MUST be DEEP GOLDEN (12 min). Don't rush — this is where all flavor comes from.<br>Raw onion 350g → 140g after frying (60% shrink)</div>
+    <div class="warn">🔑 Onion MUST be DEEP GOLDEN — 12 min minimum. Don't rush. Oil must separate after masala paste. These 2 steps = all the flavor.<br>Raw 350g onion → 140g after frying (60% shrink).</div>
     <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
-      <tr class="raw"><td></td><td colspan="5">350g raw onion → ~140g cooked. 60% shrink. Always use MORE raw.</td></tr>
+      <tr class="raw"><td></td><td colspan="5">350g raw onion → ~140g cooked. Always start with more raw onion than you think.</td></tr>
       <tr><td><span class="sn">1</span></td><td>Heat oil</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>60ml</td><td class="tt">1 min</td></tr>
       <tr><td><span class="sn">2</span></td><td>Curry leaves crackle</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>3 sprigs</td><td class="tt">15 sec</td></tr>
-      <tr><td><span class="sn">3</span></td><td>Sliced onion — DEEP GOLDEN (don't rush)</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>350g</td><td class="tt">12 min</td></tr>
-      <tr><td><span class="sn">4</span></td><td>Fresh masala paste — till oil separates</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>All paste</td><td class="tt">5 min</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Sliced onion (Ziplock A portion) — DEEP GOLDEN</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>350g</td><td class="tt">12 min</td></tr>
+      <tr><td><span class="sn">4</span></td><td>Fresh masala paste — cook till oil separates at edges</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>All paste</td><td class="tt">5 min</td></tr>
       <tr><td><span class="sn">5</span></td><td>Kashmiri chilli + coriander pwd + turmeric + pepper</td><td><span class="bb">Big</span></td><td><span class="fl">Low</span></td><td>20g, 25g, 4g, 6g</td><td class="tt">2 min</td></tr>
-      <tr><td><span class="sn">6</span></td><td>Chopped tomato — cook mushy</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>2 tomatoes (180g)</td><td class="tt">5 min</td></tr>
+      <tr><td><span class="sn">6</span></td><td>Chopped tomato (Box 1) — cook mushy</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>2 tomatoes (180g)</td><td class="tt">5 min</td></tr>
       <tr><td><span class="sn">7</span></td><td>Garam masala</td><td><span class="bb">Big</span></td><td><span class="fl">Low</span></td><td>10g</td><td class="tt">1 min</td></tr>
-      <tr><td><span class="sn">8</span></td><td>Marinated chicken — sear</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>1kg</td><td class="tt">3 min</td></tr>
+      <tr><td><span class="sn">8</span></td><td>Marinated chicken — sear high</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>1kg</td><td class="tt">3 min</td></tr>
       <tr><td><span class="sn">9</span></td><td>Salt + water → boil → cover low</td><td><span class="bb">Big</span></td><td><span class="fh">High</span>→<span class="fl">Low</span></td><td>10g salt, 300ml water</td><td class="tt">20 min</td></tr>
       <tr><td><span class="sn">10</span></td><td>Coconut milk — simmer</td><td><span class="bb">Big</span></td><td><span class="fl">Low</span></td><td>200ml</td><td class="tt">5 min</td></tr>
-      <tr><td><span class="sn">11</span></td><td>Off. Coriander + mint. Keep half for Monday.</td><td><span class="bn">None</span></td><td>—</td><td>20g coriander</td><td>—</td></tr>
+      <tr><td><span class="sn">11</span></td><td>Off. Coriander + mint. Keep half for Monday.</td><td><span class="bn">None</span></td><td>—</td><td>20g coriander, 10g mint</td><td>—</td></tr>
       <tr class="tot"><td></td><td colspan="4">TOTAL COOK TIME</td><td>50 min</td></tr>
     </tbody></table>
-    <div class="warn">🍚 Rice for dinner: 300g rice + 720ml water, high→low, 16 min covered on big burner.</div>
+    <div class="warn">🍚 Dinner rice: 300g rice + 720ml water, big burner, high→low, 16 min covered.</div>
+
+    <div class="ml mldessert">🍉 Dessert + Dry Fruits <span class="tag">3 ppl</span></div>
+    <div class="dessert-row">
+      <div class="dfruit">🍌 Banana — 1 each</div>
+      <div class="dfruit wm">🍉 Watermelon — 150g each</div>
+      <div class="dfruit dry">🌰 Badam 10 pcs + Kismis 15 pcs</div>
+    </div>
 
     <!-- FEEDBACK: Chicken Curry -->
     <div class="fb-wrap" data-dish="sun_chicken_curry">
-      <div class="fb-toggle" onclick="toggleFb(this)">
-        💬 Feedback: Chicken Curry
-        <span class="fb-badge">No reviews yet</span>
-        <span class="fb-avg"></span>
-        <span class="fb-arr">▼</span>
-      </div>
+      <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Chicken Curry<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
       <div class="fb-body">
-        <div class="name-row">
-          <label>Your name:</label>
-          <input type="text" class="name-input" placeholder="Enter your name" oninput="setName(this.value)">
+        <div class="name-row"><label>Your name:</label><input type="text" class="name-input" placeholder="Enter your name" oninput="setName(this.value)"></div>
+        <div class="stars-row"><label>Rating:</label>
+          <span class="star" onclick="setRating('sun_chicken_curry',1)">★</span><span class="star" onclick="setRating('sun_chicken_curry',2)">★</span><span class="star" onclick="setRating('sun_chicken_curry',3)">★</span><span class="star" onclick="setRating('sun_chicken_curry',4)">★</span><span class="star" onclick="setRating('sun_chicken_curry',5)">★</span>
         </div>
-        <div class="stars-row">
-          <label>Rating:</label>
-          <span class="star" onclick="setRating('sun_chicken_curry',1)">★</span>
-          <span class="star" onclick="setRating('sun_chicken_curry',2)">★</span>
-          <span class="star" onclick="setRating('sun_chicken_curry',3)">★</span>
-          <span class="star" onclick="setRating('sun_chicken_curry',4)">★</span>
-          <span class="star" onclick="setRating('sun_chicken_curry',5)">★</span>
-        </div>
-        <textarea class="fb-ta" placeholder="How was it? Spice level? What to change?" oninput="setComment('sun_chicken_curry',this.value)"></textarea>
-        <div class="fb-list"></div>
-        <div class="sync-status"></div>
+        <textarea class="fb-ta" placeholder="Spice level? Masala enough? Coconut milk taste?" oninput="setComment('sun_chicken_curry',this.value)"></textarea>
+        <div class="fb-list"></div><div class="sync-status"></div>
       </div>
     </div>
   </div>
@@ -341,36 +422,31 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
   <div class="dh" onclick="toggleDay(this)"><h2>🟢 Monday — Idli + Curry Reheat</h2><span class="arr">▼</span></div>
   <div class="db">
     <div class="pbox">👥 Breakfast: 3 | Lunch: 1 | Dinner: 3</div>
-    <div class="info">✅ Zero new cooking. Max 15 min kitchen time. Everything from Sunday.</div>
-    <div class="warn">💡 Monday EVENING: Grind soaked urad dal (5 min) → ready for Tuesday dosa!</div>
+    <div class="info">✅ Zero new cooking. Idli batter fermented overnight. Max 15 min kitchen time.</div>
+    <div class="warn">💡 Monday EVENING: Grind soaked urad dal (5 min) → rest overnight → ready for Tuesday dosa!</div>
 
-    <div class="ml mlb">🌅 Idli + Chutney <span class="tag">3 ppl</span></div>
+    <div class="ml mldry">🌰 Morning — Dry Fruits <span class="tag">3 ppl</span></div>
+    <div class="dessert-row">
+      <div class="dfruit dry">🌰 Badam 10 pcs per person</div>
+      <div class="dfruit dry">🍇 Kismis 15 pcs per person</div>
+    </div>
+
+    <div class="ml mlb">🌅 Breakfast — Idli + Chutney <span class="tag">3 ppl</span></div>
     <div class="sh"><h4>Idli</h4><span class="tb">⏱ 15 min</span></div>
     <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
-      <tr><td><span class="sn">1</span></td><td>Grease idli plates, pour batter</td><td><span class="bn">None</span></td><td>—</td><td>500ml batter → 10–12 idlis</td><td class="tt">2 min</td></tr>
-      <tr><td><span class="sn">2</span></td><td>Boil water in cooker</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>500ml water</td><td class="tt">3 min</td></tr>
-      <tr><td><span class="sn">3</span></td><td>Steam</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">10 min</td></tr>
-      <tr><td><span class="sn">4</span></td><td>Serve with chutney + 5g ghee</td><td><span class="bn">None</span></td><td>—</td><td>—</td><td>—</td></tr>
+      <tr><td><span class="sn">1</span></td><td>Add salt to fermented batter, mix gently</td><td><span class="bn">None</span></td><td>—</td><td>~700ml batter, 5g salt</td><td class="tt">1 min</td></tr>
+      <tr><td><span class="sn">2</span></td><td>Grease idli plates, pour batter</td><td><span class="bn">None</span></td><td>—</td><td>10–12 idlis</td><td class="tt">2 min</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Boil water in cooker</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>500ml water</td><td class="tt">3 min</td></tr>
+      <tr><td><span class="sn">4</span></td><td>Steam</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">10 min</td></tr>
+      <tr><td><span class="sn">5</span></td><td>Serve with chutney + 5g ghee per plate</td><td><span class="bn">None</span></td><td>—</td><td>—</td><td>—</td></tr>
       <tr class="tot"><td></td><td colspan="4">TOTAL</td><td>15 min</td></tr>
     </tbody></table>
-
-    <!-- FEEDBACK: Idli -->
-    <div class="fb-wrap" data-dish="mon_idli">
-      <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Idli<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
-      <div class="fb-body">
-        <div class="name-row"><label>Your name:</label><input type="text" class="name-input" placeholder="Enter your name" oninput="setName(this.value)"></div>
-        <div class="stars-row"><label>Rating:</label>
-          <span class="star" onclick="setRating('mon_idli',1)">★</span><span class="star" onclick="setRating('mon_idli',2)">★</span><span class="star" onclick="setRating('mon_idli',3)">★</span><span class="star" onclick="setRating('mon_idli',4)">★</span><span class="star" onclick="setRating('mon_idli',5)">★</span>
-        </div>
-        <textarea class="fb-ta" placeholder="How was the idli? Soft? Chutney taste?" oninput="setComment('mon_idli',this.value)"></textarea>
-        <div class="fb-list"></div><div class="sync-status"></div>
-      </div>
-    </div>
 
     <div class="ml mll">🍚 Lunch — Curry + Rice Reheat <span class="rtag">♻️ Reheat</span><span class="tag">1 ppl</span></div>
     <table><thead><tr><th>Item</th><th>How</th><th>Time</th></tr></thead><tbody>
       <tr><td>Chicken curry</td><td>Small burner, low, covered + 30ml water</td><td>5 min</td></tr>
-      <tr><td>Rice</td><td>100g rice + 240ml water, high→low</td><td>15 min</td></tr>
+      <tr><td>Rice</td><td>100g + 240ml water, high→low, 15 min</td><td>15 min</td></tr>
+      <tr><td>Buttermilk (Bottle 1)</td><td>Pour 200ml — no prep</td><td>—</td></tr>
     </tbody></table>
 
     <div class="ml mld">🌙 Dinner — Curry + Rice Reheat <span class="rtag">♻️ Reheat</span><span class="tag">3 ppl</span></div>
@@ -380,15 +456,31 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
       <tr><td>Appalam</td><td>Roast on flame</td><td>2 min</td></tr>
     </tbody></table>
 
-    <!-- FEEDBACK: Curry Monday -->
+    <div class="ml mldessert">🍌 Dessert <span class="tag">3 ppl</span></div>
+    <div class="dessert-row">
+      <div class="dfruit">🍌 Banana — 1 each</div>
+      <div class="dfruit grapes">🍇 Grapes — 100g each</div>
+    </div>
+
+    <div class="fb-wrap" data-dish="mon_idli">
+      <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Idli<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
+      <div class="fb-body">
+        <div class="name-row"><label>Your name:</label><input type="text" class="name-input" placeholder="Enter your name" oninput="setName(this.value)"></div>
+        <div class="stars-row"><label>Rating:</label>
+          <span class="star" onclick="setRating('mon_idli',1)">★</span><span class="star" onclick="setRating('mon_idli',2)">★</span><span class="star" onclick="setRating('mon_idli',3)">★</span><span class="star" onclick="setRating('mon_idli',4)">★</span><span class="star" onclick="setRating('mon_idli',5)">★</span>
+        </div>
+        <textarea class="fb-ta" placeholder="Soft? Chutney taste? Ghee ok?" oninput="setComment('mon_idli',this.value)"></textarea>
+        <div class="fb-list"></div><div class="sync-status"></div>
+      </div>
+    </div>
     <div class="fb-wrap" data-dish="mon_curry_reheat">
-      <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Chicken Curry (Monday)<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
+      <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Curry Monday<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
       <div class="fb-body">
         <div class="name-row"><label>Your name:</label><input type="text" class="name-input" placeholder="Enter your name" oninput="setName(this.value)"></div>
         <div class="stars-row"><label>Rating:</label>
           <span class="star" onclick="setRating('mon_curry_reheat',1)">★</span><span class="star" onclick="setRating('mon_curry_reheat',2)">★</span><span class="star" onclick="setRating('mon_curry_reheat',3)">★</span><span class="star" onclick="setRating('mon_curry_reheat',4)">★</span><span class="star" onclick="setRating('mon_curry_reheat',5)">★</span>
         </div>
-        <textarea class="fb-ta" placeholder="Curry after reheating — taste ok? Masala level?" oninput="setComment('mon_curry_reheat',this.value)"></textarea>
+        <textarea class="fb-ta" placeholder="Reheat ok? Masala level? Compare to Sunday?" oninput="setComment('mon_curry_reheat',this.value)"></textarea>
         <div class="fb-list"></div><div class="sync-status"></div>
       </div>
     </div>
@@ -401,27 +493,55 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
   <div class="db">
     <div class="pbox">👥 Breakfast: 3 | Lunch: 0 (skip) | Dinner: 3</div>
 
+    <div class="ml mldry">🌰 Morning — Dry Fruits</div>
+    <div class="dessert-row">
+      <div class="dfruit dry">🌰 Badam 10 pcs</div>
+      <div class="dfruit dry">🍇 Kismis 15 pcs</div>
+    </div>
+
     <div class="ml mlb">🌅 Urad Dosa <span class="tag">3 ppl • 15 dosas</span></div>
-    <div class="warn">Batter ground Monday evening, rested overnight = crispy dosas!</div>
-    <div class="sh"><h4>Batter (grind Monday evening)</h4><span class="tb">⏱ 5 min</span></div>
-    <table><thead><tr><th>Ingredient</th><th>Qty</th></tr></thead><tbody>
-      <tr><td>Soaked urad dal</td><td>250g (soaked from Sunday)</td></tr>
-      <tr><td>Water (while grinding)</td><td>150–180ml — add slowly</td></tr>
-      <tr><td>Salt</td><td>5g</td></tr>
-      <tr><td colspan="2">Grind smooth + fluffy. Rest 8+ hrs overnight. Use Tuesday morning.</td></tr>
+    <div class="warn">Batter ground Monday evening, rested overnight = crispy, sour, restaurant-style dosas!</div>
+    <div class="sh"><h4>Batter (grind Monday evening — 5 min)</h4><span class="tb">use Tue morning</span></div>
+    <table><thead><tr><th>Ingredient</th><th>Qty</th><th>Notes</th></tr></thead><tbody>
+      <tr><td>Soaked urad dal</td><td>150g (soaked Sun)</td><td>Grind very smooth + fluffy</td></tr>
+      <tr><td>Water (while grinding)</td><td>100–120ml — add slowly</td><td>Don't add too much — batter should be thick</td></tr>
+      <tr><td>Salt</td><td>5g</td><td>Add before making dosa, not while grinding</td></tr>
+      <tr><td colspan="3">Rest 8+ hrs overnight in fridge. Use Tuesday morning. Keep remainder for Friday!</td></tr>
     </tbody></table>
 
-    <div class="sh"><h4>Making Dosas (Tuesday morning)</h4><span class="tb">⏱ 20 min</span></div>
+    <div class="sh"><h4>Making Dosas</h4><span class="tb">⏱ 20 min</span></div>
     <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
-      <tr><td><span class="sn">1</span></td><td>Heat tava — water drop should sizzle</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>—</td><td class="tt">2 min</td></tr>
-      <tr><td><span class="sn">2</span></td><td>Reduce. Pour from centre, spread thin.</td><td><span class="bb">Big</span></td><td><span class="fm">Med-High</span></td><td>~60ml per dosa</td><td class="tt">2 min</td></tr>
+      <tr><td><span class="sn">1</span></td><td>Heat tava — water drop should sizzle and evaporate</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>—</td><td class="tt">2 min</td></tr>
+      <tr><td><span class="sn">2</span></td><td>Reduce. Pour from centre, spread thin in circles.</td><td><span class="bb">Big</span></td><td><span class="fm">Med-High</span></td><td>~60ml per dosa</td><td class="tt">2 min</td></tr>
       <tr><td><span class="sn">3</span></td><td>Drizzle sesame oil on edges</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>3ml per dosa</td><td class="tt">30 sec</td></tr>
-      <tr><td><span class="sn">4</span></td><td>Edges lift + golden → flip</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">1 min</td></tr>
-      <tr><td><span class="sn">5</span></td><td>Repeat 15 dosas. Keep batter for Friday!</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">15 min</td></tr>
+      <tr><td><span class="sn">4</span></td><td>Edges lift + golden underneath → flip</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">1 min</td></tr>
+      <tr><td><span class="sn">5</span></td><td>Repeat 15 dosas. Refrigerate remaining batter for Friday.</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">15 min</td></tr>
       <tr class="tot"><td></td><td colspan="4">TOTAL</td><td>20 min</td></tr>
     </tbody></table>
 
-    <!-- FEEDBACK: Urad Dosa -->
+    <div class="ml mld">🌙 Dinner — Veg Pulao <span class="tag">3 ppl</span></div>
+    <div class="info"><b>Masala fix:</b> 250g raw onion, doubled spice qty, 30g ghee, whole spices.</div>
+    <div class="sh"><h4>Veg Pulao</h4><span class="tb">⏱ 25 min active</span></div>
+    <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
+      <tr class="raw"><td></td><td colspan="5">Soak 300g rice 20 min before. 250g raw onion → ~100g cooked.</td></tr>
+      <tr><td><span class="sn">1</span></td><td>Heat ghee</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>30g ghee</td><td class="tt">30 sec</td></tr>
+      <tr><td><span class="sn">2</span></td><td>Whole spices</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>3 bay, 4 cardamom, 4 cloves, 2 cinnamon, 1 star anise</td><td class="tt">30 sec</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Sliced onion — golden (Ziplock B portion)</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>250g</td><td class="tt">8 min</td></tr>
+      <tr><td><span class="sn">4</span></td><td>GG paste — no raw smell</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>25g</td><td class="tt">3 min</td></tr>
+      <tr><td><span class="sn">5</span></td><td>Kashmiri chilli + coriander pwd + garam masala + turmeric</td><td><span class="bb">Big</span></td><td><span class="fl">Low</span></td><td>10g, 15g, 8g, 3g</td><td class="tt">2 min</td></tr>
+      <tr><td><span class="sn">6</span></td><td>Veggies (from boxes) — toss</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>100g beans (Box 2), 100g carrot (Box 2), 100g capsicum (Ziplock D), 150g peas</td><td class="tt">3 min</td></tr>
+      <tr><td><span class="sn">7</span></td><td>Soaked rice + water + mint (Box 4) + salt → boil</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>300g rice, 700ml water, 20g mint, 8g salt</td><td class="tt">3 min</td></tr>
+      <tr><td><span class="sn">8</span></td><td>Cover, low, absorb</td><td><span class="bb">Big</span></td><td><span class="fl">Low</span></td><td>—</td><td class="tt">12 min</td></tr>
+      <tr><td><span class="sn">9</span></td><td>Off. Rest 5 min. Drizzle 10g ghee. Coriander.</td><td><span class="bn">None</span></td><td>—</td><td>—</td><td class="tt">5 min</td></tr>
+      <tr class="tot"><td></td><td colspan="4">TOTAL (+20 min soak)</td><td>25 min</td></tr>
+    </tbody></table>
+
+    <div class="ml mldessert">🍌 Dessert <span class="tag">3 ppl</span></div>
+    <div class="dessert-row">
+      <div class="dfruit">🍌 Banana — 1 each</div>
+      <div class="dfruit wm">🍉 Watermelon — 150g each</div>
+    </div>
+
     <div class="fb-wrap" data-dish="tue_urad_dosa">
       <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Urad Dosa<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
       <div class="fb-body">
@@ -429,29 +549,10 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
         <div class="stars-row"><label>Rating:</label>
           <span class="star" onclick="setRating('tue_urad_dosa',1)">★</span><span class="star" onclick="setRating('tue_urad_dosa',2)">★</span><span class="star" onclick="setRating('tue_urad_dosa',3)">★</span><span class="star" onclick="setRating('tue_urad_dosa',4)">★</span><span class="star" onclick="setRating('tue_urad_dosa',5)">★</span>
         </div>
-        <textarea class="fb-ta" placeholder="Crispy? Too thick? Chutney pairing?" oninput="setComment('tue_urad_dosa',this.value)"></textarea>
+        <textarea class="fb-ta" placeholder="Crispy? Too thick? Fermented taste?" oninput="setComment('tue_urad_dosa',this.value)"></textarea>
         <div class="fb-list"></div><div class="sync-status"></div>
       </div>
     </div>
-
-    <div class="ml mld">🌙 Dinner — Veg Pulao <span class="tag">3 ppl</span></div>
-    <div class="info"><b>Masala fix:</b> 250g raw onion (→110g cooked), doubled spice qty, 30g ghee, fresh whole spices.</div>
-    <div class="sh"><h4>Veg Pulao</h4><span class="tb">⏱ 25 min active</span></div>
-    <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
-      <tr class="raw"><td></td><td colspan="5">Soak 300g rice 20 min before. Raw onion 250g → ~100g cooked.</td></tr>
-      <tr><td><span class="sn">1</span></td><td>Heat ghee</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>30g ghee</td><td class="tt">30 sec</td></tr>
-      <tr><td><span class="sn">2</span></td><td>Whole spices</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>3 bay, 4 cardamom, 4 cloves, 2 cinnamon, 1 star anise</td><td class="tt">30 sec</td></tr>
-      <tr><td><span class="sn">3</span></td><td>Sliced onion — golden</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>250g</td><td class="tt">8 min</td></tr>
-      <tr><td><span class="sn">4</span></td><td>GG paste — no raw smell</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>25g</td><td class="tt">3 min</td></tr>
-      <tr><td><span class="sn">5</span></td><td>Kashmiri chilli + coriander pwd + garam masala + turmeric</td><td><span class="bb">Big</span></td><td><span class="fl">Low</span></td><td>10g, 15g, 8g, 3g</td><td class="tt">2 min</td></tr>
-      <tr><td><span class="sn">6</span></td><td>All veggies</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>100g beans, 100g carrot, 100g capsicum, 150g peas</td><td class="tt">3 min</td></tr>
-      <tr><td><span class="sn">7</span></td><td>Soaked rice + water + mint + salt → boil</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>300g rice, 700ml water, 20g mint, 8g salt</td><td class="tt">3 min</td></tr>
-      <tr><td><span class="sn">8</span></td><td>Cover, low, cook till absorbed</td><td><span class="bb">Big</span></td><td><span class="fl">Low</span></td><td>—</td><td class="tt">12 min</td></tr>
-      <tr><td><span class="sn">9</span></td><td>Off. Rest 5 min. 10g ghee drizzle. Coriander.</td><td><span class="bn">None</span></td><td>—</td><td>—</td><td class="tt">5 min</td></tr>
-      <tr class="tot"><td></td><td colspan="4">TOTAL (+20 min soak)</td><td>25 min</td></tr>
-    </tbody></table>
-
-    <!-- FEEDBACK: Veg Pulao -->
     <div class="fb-wrap" data-dish="tue_veg_pulao">
       <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Veg Pulao<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
       <div class="fb-body">
@@ -459,7 +560,7 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
         <div class="stars-row"><label>Rating:</label>
           <span class="star" onclick="setRating('tue_veg_pulao',1)">★</span><span class="star" onclick="setRating('tue_veg_pulao',2)">★</span><span class="star" onclick="setRating('tue_veg_pulao',3)">★</span><span class="star" onclick="setRating('tue_veg_pulao',4)">★</span><span class="star" onclick="setRating('tue_veg_pulao',5)">★</span>
         </div>
-        <textarea class="fb-ta" placeholder="Masala enough? Veggies? What to change?" oninput="setComment('tue_veg_pulao',this.value)"></textarea>
+        <textarea class="fb-ta" placeholder="Masala enough? Veggies? Ghee taste?" oninput="setComment('tue_veg_pulao',this.value)"></textarea>
         <div class="fb-list"></div><div class="sync-status"></div>
       </div>
     </div>
@@ -471,64 +572,72 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
   <div class="dh" onclick="toggleDay(this)"><h2>🟢 Wednesday — Neer Dosa + Tomato Rice</h2><span class="arr">▼</span></div>
   <div class="db">
     <div class="pbox">👥 Breakfast: 3 | Lunch: 1 | Dinner: 3</div>
-    <div class="warn">💡 Cook tomato rice morning (4 portions). Reheat evening. Both burners parallel!</div>
+    <div class="warn">💡 Neer dosa batter = ground rice (soaked Sunday). NOT flour. Already in fridge. Both burners parallel for tomato rice!</div>
+
+    <div class="ml mldry">🌰 Morning — Dry Fruits</div>
+    <div class="dessert-row">
+      <div class="dfruit dry">🌰 Badam 10 pcs</div><div class="dfruit dry">🍇 Kismis 15 pcs</div>
+    </div>
 
     <div class="ml mlb">🌅 Neer Dosa <span class="tag">3 ppl • 12–15 dosas</span></div>
-    <div class="sh"><h4>Neer Dosa</h4><span class="tb">⏱ 15 min</span></div>
+    <div class="warn">🔑 Batter was soaked + ground Sunday and stored in fridge. Just stir well and use. Rice ground batter = softer, silkier texture than flour.</div>
+    <div class="sh"><h4>Neer Dosa (from Sunday ground batter)</h4><span class="tb">⏱ 15 min</span></div>
     <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
-      <tr><td><span class="sn">1</span></td><td>Mix very thin batter</td><td><span class="bn">None</span></td><td>—</td><td>200g rice flour, 500ml water, 3g salt</td><td class="tt">2 min</td></tr>
-      <tr><td><span class="sn">2</span></td><td>Heat tava, wipe with oil cloth</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">1 min</td></tr>
-      <tr><td><span class="sn">3</span></td><td>Pour thin, swirl, cover 1 min — no flip</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>~50ml per dosa</td><td class="tt">1 min each</td></tr>
-      <tr><td><span class="sn">4</span></td><td>Fold, remove. Repeat 12–15 times.</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">12 min</td></tr>
+      <tr><td><span class="sn">1</span></td><td>Take Sunday batter from fridge. Add salt, stir well. Check consistency — should be very thin (watery).</td><td><span class="bn">None</span></td><td>—</td><td>200g rice was soaked → ~600ml thin batter, 3g salt</td><td class="tt">2 min</td></tr>
+      <tr><td><span class="sn">2</span></td><td>Heat tava, wipe with oil cloth lightly</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">1 min</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Pour thin, swirl quickly to spread — cover with lid</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>~50ml per dosa</td><td class="tt">1 min each</td></tr>
+      <tr><td><span class="sn">4</span></td><td>Edges turn white, center cooked — fold and remove. No flip needed.</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">—</td></tr>
+      <tr><td><span class="sn">5</span></td><td>Repeat 12–15 dosas</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">12 min</td></tr>
       <tr class="tot"><td></td><td colspan="4">TOTAL</td><td>15 min</td></tr>
     </tbody></table>
 
-    <!-- FEEDBACK: Neer Dosa -->
-    <div class="fb-wrap" data-dish="wed_neer_dosa">
-      <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Neer Dosa<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
-      <div class="fb-body">
-        <div class="name-row"><label>Your name:</label><input type="text" class="name-input" placeholder="Enter your name" oninput="setName(this.value)"></div>
-        <div class="stars-row"><label>Rating:</label>
-          <span class="star" onclick="setRating('wed_neer_dosa',1)">★</span><span class="star" onclick="setRating('wed_neer_dosa',2)">★</span><span class="star" onclick="setRating('wed_neer_dosa',3)">★</span><span class="star" onclick="setRating('wed_neer_dosa',4)">★</span><span class="star" onclick="setRating('wed_neer_dosa',5)">★</span>
-        </div>
-        <textarea class="fb-ta" placeholder="Texture? Too thin/thick? Chutney pairing?" oninput="setComment('wed_neer_dosa',this.value)"></textarea>
-        <div class="fb-list"></div><div class="sync-status"></div>
-      </div>
-    </div>
-
-    <div class="ml mll">🍚 Lunch + Dinner — Tomato Rice <span class="tag">4 portions total</span></div>
-    <div class="info"><b>Masala fix:</b> Kashmiri chilli for color, 2× spice qty, ghee finish, peanuts for texture, tamarind for tang.</div>
-    <div class="warn">💡 Big burner: rice. Small burner: masala. Both parallel = 16 min total!</div>
-
+    <div class="ml mll">🍚 Lunch + Dinner — Tomato Rice <span class="tag">4 portions</span></div>
+    <div class="warn">💡 Big burner: rice. Small burner: masala. Both parallel → done in 16 min!</div>
     <div class="sh"><h4>Rice (Big Burner)</h4><span class="tb">⏱ 16 min</span></div>
     <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
       <tr><td><span class="sn">1</span></td><td>Rice + water + salt → boil</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>400g rice, 900ml water, 5g salt</td><td class="tt">4 min</td></tr>
       <tr><td><span class="sn">2</span></td><td>Cover, low</td><td><span class="bb">Big</span></td><td><span class="fl">Low</span></td><td>—</td><td class="tt">12 min</td></tr>
     </tbody></table>
 
-    <div class="sh"><h4>Tomato Masala (Small Burner — parallel)</h4><span class="tb">⏱ 15 min</span></div>
+    <div class="sh"><h4>Tomato Masala (Small Burner — parallel)</h4><span class="tb">⏱ 16 min</span></div>
     <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
-      <tr class="raw"><td></td><td colspan="5">Raw onion 200g → ~80g. Tomato 300g → ~150g cooked.</td></tr>
-      <tr><td><span class="sn">1</span></td><td>Heat oil</td><td><span class="bs">Small</span></td><td><span class="fh">High</span></td><td>40ml</td><td class="tt">30 sec</td></tr>
-      <tr><td><span class="sn">2</span></td><td>Mustard + jeera + curry leaves crackle</td><td><span class="bs">Small</span></td><td><span class="fh">High</span></td><td>4g mustard, 4g jeera, 2 sprigs</td><td class="tt">30 sec</td></tr>
-      <tr><td><span class="sn">3</span></td><td>Peanuts — golden</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>40g</td><td class="tt">2 min</td></tr>
-      <tr><td><span class="sn">4</span></td><td>Onion — golden</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>200g diced</td><td class="tt">5 min</td></tr>
-      <tr><td><span class="sn">5</span></td><td>Capsicum — toss</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>100g (1 capsicum, from stock)</td><td class="tt">2 min</td></tr>
-      <tr><td><span class="sn">6</span></td><td>Tomato + tamarind paste — mushy</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>300g tomato, 10g tamarind paste</td><td class="tt">4 min</td></tr>
-      <tr><td><span class="sn">7</span></td><td>Kashmiri chilli + coriander pwd + turmeric + salt</td><td><span class="bs">Small</span></td><td><span class="fl">Low</span></td><td>15g, 12g, 3g, 8g</td><td class="tt">2 min</td></tr>
-      <tr><td><span class="sn">8</span></td><td>Mix cooked rice into masala — big burner toss</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>All rice</td><td class="tt">3 min</td></tr>
-      <tr><td><span class="sn">9</span></td><td>15g ghee + coriander finish. Keep ¾ for dinner.</td><td><span class="bn">None</span></td><td>—</td><td>—</td><td>—</td></tr>
-      <tr class="tot"><td></td><td colspan="4">TOTAL (parallel = same 16 min)</td><td>16 min</td></tr>
+      <tr class="raw"><td></td><td colspan="5">200g raw onion → ~80g cooked. 300g raw tomato → ~150g cooked.</td></tr>
+      <tr><td><span class="sn">1</span></td><td>Heat oil → mustard + jeera + curry leaves crackle</td><td><span class="bs">Small</span></td><td><span class="fh">High</span></td><td>40ml oil, 4g mustard, 4g jeera, 2 sprigs</td><td class="tt">1 min</td></tr>
+      <tr><td><span class="sn">2</span></td><td>Peanuts — golden</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>40g</td><td class="tt">2 min</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Onion diced (Ziplock B) — golden</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>200g</td><td class="tt">5 min</td></tr>
+      <tr><td><span class="sn">4</span></td><td>Capsicum (Ziplock D) — toss</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>100g (1 capsicum)</td><td class="tt">2 min</td></tr>
+      <tr><td><span class="sn">5</span></td><td>Tomato (Box 1) + tamarind — mushy</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>300g tomato, 10g tamarind paste</td><td class="tt">4 min</td></tr>
+      <tr><td><span class="sn">6</span></td><td>Kashmiri chilli + coriander pwd + turmeric + salt</td><td><span class="bs">Small</span></td><td><span class="fl">Low</span></td><td>15g, 12g, 3g, 8g</td><td class="tt">2 min</td></tr>
+      <tr><td><span class="sn">7</span></td><td>Mix all cooked rice into masala on big burner — toss</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>All rice</td><td class="tt">3 min</td></tr>
+      <tr><td><span class="sn">8</span></td><td>15g ghee finish + coriander. Keep ¾ for dinner.</td><td><span class="bn">None</span></td><td>—</td><td>—</td><td>—</td></tr>
+      <tr class="tot"><td></td><td colspan="4">TOTAL (parallel with rice)</td><td>16 min</td></tr>
     </tbody></table>
 
-    <div class="ml mld">🌙 Dinner — Reheat Tomato Rice <span class="rtag">♻️ Reheat</span><span class="tag">3 ppl</span></div>
+    <div class="ml mld">🌙 Dinner — Reheat Tomato Rice + Egg <span class="rtag">♻️ Reheat</span><span class="tag">3 ppl</span></div>
     <table><thead><tr><th>Item</th><th>How</th><th>Time</th></tr></thead><tbody>
       <tr><td>Tomato rice</td><td>Big burner, low flame, covered + 30ml water, stir</td><td>5 min</td></tr>
-      <tr><td>Boiled egg</td><td>1 per person from fridge</td><td>—</td></tr>
+      <tr><td>Boiled egg</td><td>From fridge — 1 per person</td><td>—</td></tr>
       <tr><td>Curd</td><td>50g per person</td><td>—</td></tr>
+      <tr><td>Buttermilk (Bottle 2)</td><td>Pour 200ml — no prep</td><td>—</td></tr>
     </tbody></table>
 
-    <!-- FEEDBACK: Tomato Rice -->
+    <div class="ml mldessert">🍉 Dessert <span class="tag">3 ppl</span></div>
+    <div class="dessert-row">
+      <div class="dfruit">🍌 Banana — 1 each</div>
+      <div class="dfruit wm">🍉 Watermelon — 150g each</div>
+    </div>
+
+    <div class="fb-wrap" data-dish="wed_neer_dosa">
+      <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Neer Dosa (Rice ground)<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
+      <div class="fb-body">
+        <div class="name-row"><label>Your name:</label><input type="text" class="name-input" placeholder="Enter your name" oninput="setName(this.value)"></div>
+        <div class="stars-row"><label>Rating:</label>
+          <span class="star" onclick="setRating('wed_neer_dosa',1)">★</span><span class="star" onclick="setRating('wed_neer_dosa',2)">★</span><span class="star" onclick="setRating('wed_neer_dosa',3)">★</span><span class="star" onclick="setRating('wed_neer_dosa',4)">★</span><span class="star" onclick="setRating('wed_neer_dosa',5)">★</span>
+        </div>
+        <textarea class="fb-ta" placeholder="Rice ground vs flour — difference? Texture? Softness?" oninput="setComment('wed_neer_dosa',this.value)"></textarea>
+        <div class="fb-list"></div><div class="sync-status"></div>
+      </div>
+    </div>
     <div class="fb-wrap" data-dish="wed_tomato_rice">
       <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Tomato Rice<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
       <div class="fb-body">
@@ -536,7 +645,7 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
         <div class="stars-row"><label>Rating:</label>
           <span class="star" onclick="setRating('wed_tomato_rice',1)">★</span><span class="star" onclick="setRating('wed_tomato_rice',2)">★</span><span class="star" onclick="setRating('wed_tomato_rice',3)">★</span><span class="star" onclick="setRating('wed_tomato_rice',4)">★</span><span class="star" onclick="setRating('wed_tomato_rice',5)">★</span>
         </div>
-        <textarea class="fb-ta" placeholder="Masala level? Tangy enough? Peanuts ok?" oninput="setComment('wed_tomato_rice',this.value)"></textarea>
+        <textarea class="fb-ta" placeholder="Masala level? Tangy? Peanuts ok? Color?" oninput="setComment('wed_tomato_rice',this.value)"></textarea>
         <div class="fb-list"></div><div class="sync-status"></div>
       </div>
     </div>
@@ -548,51 +657,42 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
   <div class="dh" onclick="toggleDay(this)"><h2>🔵 Thursday — Paddu + Biryani</h2><span class="arr">▼</span></div>
   <div class="db">
     <div class="pbox">👥 Breakfast: 3 | Lunch: 1 | Dinner: 3</div>
-    <div class="info">✅ Biryani chicken marinated since Sunday. Birista (fried onion) is the key flavor step.</div>
+
+    <div class="ml mldry">🌰 Morning — Dry Fruits</div>
+    <div class="dessert-row">
+      <div class="dfruit dry">🌰 Badam 10 pcs</div><div class="dfruit dry">🍇 Kismis 15 pcs</div>
+    </div>
 
     <div class="ml mlb">🌅 Paddu / Paniyaram <span class="tag">3 ppl • 18 paddus</span></div>
     <div class="sh"><h4>Paddu</h4><span class="tb">⏱ 20 min</span></div>
     <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
-      <tr><td><span class="sn">1</span></td><td>Mix batter with onion + chilli + coriander</td><td><span class="bn">None</span></td><td>—</td><td>400ml idli batter, 80g onion, 2 chilli, 10g coriander</td><td class="tt">2 min</td></tr>
+      <tr><td><span class="sn">1</span></td><td>Mix idli batter with onion (Ziplock C) + chilli + coriander</td><td><span class="bn">None</span></td><td>—</td><td>400ml batter, 80g onion, 2 chilli, 10g coriander</td><td class="tt">2 min</td></tr>
       <tr><td><span class="sn">2</span></td><td>Tadka: oil → mustard + curry leaves → mix into batter</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>5ml oil, 3g mustard</td><td class="tt">1 min</td></tr>
-      <tr><td><span class="sn">3</span></td><td>Heat paddu pan, oil each mould, pour batter, cover</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>2ml oil per mould, 25ml batter each</td><td class="tt">4 min</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Heat paddu pan, oil each mould, pour batter, cover</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>2ml oil/mould, 25ml batter each</td><td class="tt">4 min</td></tr>
       <tr><td><span class="sn">4</span></td><td>Flip each, cook other side</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">3 min</td></tr>
-      <tr><td><span class="sn">5</span></td><td>Repeat 3 batches</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">21 min</td></tr>
+      <tr><td><span class="sn">5</span></td><td>Repeat 3 batches (18 total)</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">14 min</td></tr>
       <tr class="tot"><td></td><td colspan="4">TOTAL</td><td>20 min</td></tr>
     </tbody></table>
 
-    <!-- FEEDBACK: Paddu -->
-    <div class="fb-wrap" data-dish="thu_paddu">
-      <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Paddu<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
-      <div class="fb-body">
-        <div class="name-row"><label>Your name:</label><input type="text" class="name-input" placeholder="Enter your name" oninput="setName(this.value)"></div>
-        <div class="stars-row"><label>Rating:</label>
-          <span class="star" onclick="setRating('thu_paddu',1)">★</span><span class="star" onclick="setRating('thu_paddu',2)">★</span><span class="star" onclick="setRating('thu_paddu',3)">★</span><span class="star" onclick="setRating('thu_paddu',4)">★</span><span class="star" onclick="setRating('thu_paddu',5)">★</span>
-        </div>
-        <textarea class="fb-ta" placeholder="Crispy outside? Soft inside? Onion ok?" oninput="setComment('thu_paddu',this.value)"></textarea>
-        <div class="fb-list"></div><div class="sync-status"></div>
-      </div>
-    </div>
+    <div class="ml mll">🍗 Lunch + Dinner — Chicken Biryani <span class="tag">4 portions</span></div>
+    <div class="info">Biryani chicken marinated since Sunday. Birista (fried onion) is the KEY step. Don't skip.</div>
 
-    <div class="ml mll">🍗 Lunch + Dinner — Biryani <span class="tag">4 portions</span></div>
-    <div class="info"><b>Fix:</b> Birista 400g raw → 120g deep brown + doubled spice + ghee dum = no bland biryani!</div>
-
-    <div class="sh"><h4>Part A — Birista (Fried Onion — KEY STEP)</h4><span class="tb">⏱ 15 min</span></div>
-    <div class="warn">🔑 DARK BROWN, not golden. 400g raw → 120g cooked. This is the whole flavor of biryani.</div>
+    <div class="sh"><h4>Part A — Birista (Deep Fried Onion)</h4><span class="tb">⏱ 15 min</span></div>
+    <div class="warn">🔑 DARK BROWN, not golden. 400g raw → 120g cooked. This IS the biryani flavor.</div>
     <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
-      <tr class="raw"><td></td><td colspan="5">400g thin sliced onion → 120g deep brown birista after frying</td></tr>
+      <tr class="raw"><td></td><td colspan="5">400g sliced onion (Ziplock A) → 120g deep brown birista after frying</td></tr>
       <tr><td><span class="sn">1</span></td><td>Heat oil generously</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>60ml oil</td><td class="tt">1 min</td></tr>
-      <tr><td><span class="sn">2</span></td><td>Onion thin sliced — spread out, fry till DARK BROWN</td><td><span class="bb">Big</span></td><td><span class="fm">Med→High</span></td><td>400g</td><td class="tt">13 min</td></tr>
-      <tr><td><span class="sn">3</span></td><td>Remove with slotted spoon. Keep oil in pan.</td><td><span class="bn">None</span></td><td>—</td><td>—</td><td>—</td></tr>
+      <tr><td><span class="sn">2</span></td><td>Thin sliced onion — spread out, fry to DARK BROWN (stir frequently)</td><td><span class="bb">Big</span></td><td><span class="fm">Med→High</span></td><td>400g</td><td class="tt">13 min</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Remove with slotted spoon. Keep oil in pan for cooking chicken.</td><td><span class="bn">None</span></td><td>—</td><td>—</td><td>—</td></tr>
       <tr class="tot"><td></td><td colspan="4">TOTAL</td><td>15 min</td></tr>
     </tbody></table>
 
-    <div class="sh"><h4>Part B — Cook Rice 70%</h4><span class="tb">⏱ 32 min (20 soak + 12 cook)</span></div>
+    <div class="sh"><h4>Part B — Cook Rice 70% (parallel — small burner idle)</h4><span class="tb">⏱ 32 min</span></div>
     <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
-      <tr><td><span class="sn">1</span></td><td>Soak rice</td><td><span class="bn">None</span></td><td>—</td><td>400g basmati</td><td class="tt">20 min</td></tr>
-      <tr><td><span class="sn">2</span></td><td>Boil water + spices + salt</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>1.2L water, 3 bay, 5 cardamom, 5 cloves, 2 cinnamon, 2 star anise, 12g salt</td><td class="tt">4 min</td></tr>
-      <tr><td><span class="sn">3</span></td><td>Add rice — cook 70% only</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">7 min</td></tr>
-      <tr><td><span class="sn">4</span></td><td>Drain, spread to cool</td><td><span class="bn">None</span></td><td>—</td><td>—</td><td class="tt">1 min</td></tr>
+      <tr><td><span class="sn">1</span></td><td>Soak rice (start this WHILE birista fries)</td><td><span class="bn">None</span></td><td>—</td><td>400g basmati</td><td class="tt">20 min</td></tr>
+      <tr><td><span class="sn">2</span></td><td>Boil water + whole spices + salt (small burner after birista done)</td><td><span class="bs">Small</span></td><td><span class="fh">High</span></td><td>1.2L water, spices, 12g salt</td><td class="tt">4 min</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Add rice — cook 70% (grains should have slight bite)</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">7 min</td></tr>
+      <tr><td><span class="sn">4</span></td><td>Drain fully, spread to cool</td><td><span class="bn">None</span></td><td>—</td><td>—</td><td class="tt">1 min</td></tr>
       <tr class="tot"><td></td><td colspan="4">TOTAL</td><td>32 min</td></tr>
     </tbody></table>
 
@@ -600,7 +700,7 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
     <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
       <tr><td><span class="sn">1</span></td><td>Whole spices in birista oil</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>2 bay, 3 cardamom, 3 cloves</td><td class="tt">30 sec</td></tr>
       <tr><td><span class="sn">2</span></td><td>GG paste — no raw smell</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>25g</td><td class="tt">2 min</td></tr>
-      <tr><td><span class="sn">3</span></td><td>Tomato — mushy</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>1 tomato (90g)</td><td class="tt">3 min</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Tomato (Box 1) — mushy</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>1 tomato (90g)</td><td class="tt">3 min</td></tr>
       <tr><td><span class="sn">4</span></td><td>Marinated chicken (from Sunday box) — sear</td><td><span class="bb">Big</span></td><td><span class="fh">High</span></td><td>500g</td><td class="tt">3 min</td></tr>
       <tr><td><span class="sn">5</span></td><td>Biryani masala + Kashmiri chilli pwd</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>15g, 15g</td><td class="tt">2 min</td></tr>
       <tr><td><span class="sn">6</span></td><td>Cover, cook through</td><td><span class="bb">Big</span></td><td><span class="fl">Low</span></td><td>—</td><td class="tt">10 min</td></tr>
@@ -609,11 +709,11 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
 
     <div class="sh"><h4>Part D — Layer + Dum</h4><span class="tb">⏱ 16 min</span></div>
     <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Time</th></tr></thead><tbody>
-      <tr><td><span class="sn">1</span></td><td>Chicken bottom. 70% rice on top.</td><td><span class="bn">None</span></td><td>—</td><td class="tt">1 min</td></tr>
-      <tr><td><span class="sn">2</span></td><td>Sprinkle birista + 30g ghee + mint + coriander on rice</td><td><span class="bn">None</span></td><td>—</td><td>—</td></tr>
-      <tr><td><span class="sn">3</span></td><td>Seal lid with foil. Dum.</td><td><span class="bb">Big</span></td><td><span class="fl">Low</span></td><td class="tt">12 min</td></tr>
-      <tr><td><span class="sn">4</span></td><td>Off. Rest sealed — don't open!</td><td><span class="bn">None</span></td><td>—</td><td class="tt">5 min</td></tr>
-      <tr><td><span class="sn">5</span></td><td>Open gently. Mix from bottom. Keep ¾ for dinner.</td><td><span class="bn">None</span></td><td>—</td><td>—</td></tr>
+      <tr><td><span class="sn">1</span></td><td>Chicken bottom. 70% rice on top evenly.</td><td><span class="bn">None</span></td><td>—</td><td class="tt">1 min</td></tr>
+      <tr><td><span class="sn">2</span></td><td>Birista + 30g ghee + mint + coriander sprinkled on rice</td><td><span class="bn">None</span></td><td>—</td><td>—</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Seal lid with foil. Dum cook.</td><td><span class="bb">Big</span></td><td><span class="fl">Low</span></td><td class="tt">12 min</td></tr>
+      <tr><td><span class="sn">4</span></td><td>Off. Rest sealed — don't open for 5 min!</td><td><span class="bn">None</span></td><td>—</td><td class="tt">5 min</td></tr>
+      <tr><td><span class="sn">5</span></td><td>Open gently from sides. Mix from bottom. Keep ¾ for dinner.</td><td><span class="bn">None</span></td><td>—</td><td>—</td></tr>
       <tr class="tot"><td></td><td colspan="3">TOTAL</td><td>16 min</td></tr>
     </tbody></table>
 
@@ -623,7 +723,23 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
       <tr><td>Raita</td><td>150g curd + 50g onion + coriander + salt + jeera pwd</td><td>3 min</td></tr>
     </tbody></table>
 
-    <!-- FEEDBACK: Biryani -->
+    <div class="ml mldessert">🍇 Dessert <span class="tag">3 ppl</span></div>
+    <div class="dessert-row">
+      <div class="dfruit">🍌 Banana — 1 each</div>
+      <div class="dfruit grapes">🍇 Grapes — 100g each</div>
+    </div>
+
+    <div class="fb-wrap" data-dish="thu_paddu">
+      <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Paddu<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
+      <div class="fb-body">
+        <div class="name-row"><label>Your name:</label><input type="text" class="name-input" placeholder="Enter your name" oninput="setName(this.value)"></div>
+        <div class="stars-row"><label>Rating:</label>
+          <span class="star" onclick="setRating('thu_paddu',1)">★</span><span class="star" onclick="setRating('thu_paddu',2)">★</span><span class="star" onclick="setRating('thu_paddu',3)">★</span><span class="star" onclick="setRating('thu_paddu',4)">★</span><span class="star" onclick="setRating('thu_paddu',5)">★</span>
+        </div>
+        <textarea class="fb-ta" placeholder="Crispy outside? Soft inside? Onion enough?" oninput="setComment('thu_paddu',this.value)"></textarea>
+        <div class="fb-list"></div><div class="sync-status"></div>
+      </div>
+    </div>
     <div class="fb-wrap" data-dish="thu_biryani">
       <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Biryani<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
       <div class="fb-body">
@@ -631,7 +747,7 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
         <div class="stars-row"><label>Rating:</label>
           <span class="star" onclick="setRating('thu_biryani',1)">★</span><span class="star" onclick="setRating('thu_biryani',2)">★</span><span class="star" onclick="setRating('thu_biryani',3)">★</span><span class="star" onclick="setRating('thu_biryani',4)">★</span><span class="star" onclick="setRating('thu_biryani',5)">★</span>
         </div>
-        <textarea class="fb-ta" placeholder="Masala better than last week? Rice fluffy? Chicken tender?" oninput="setComment('thu_biryani',this.value)"></textarea>
+        <textarea class="fb-ta" placeholder="Better than last week? Masala? Rice fluffy? Chicken?" oninput="setComment('thu_biryani',this.value)"></textarea>
         <div class="fb-list"></div><div class="sync-status"></div>
       </div>
     </div>
@@ -643,51 +759,43 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
   <div class="dh" onclick="toggleDay(this)"><h2>🔴 Friday — Dosa + Dal + Dry Veg</h2><span class="arr">▼</span></div>
   <div class="db">
     <div class="pbox">👥 Breakfast: 3 | Lunch: 1 | Dinner: 3</div>
-    <div class="warn">💡 Use leftover urad batter from Tuesday (slightly fermented = better taste). Dal + dry veg parallel!</div>
+    <div class="warn">💡 Leftover urad batter from Tuesday (fermented extra = better Friday taste). Dal + dry veg parallel!</div>
+
+    <div class="ml mldry">🌰 Morning — Dry Fruits</div>
+    <div class="dessert-row">
+      <div class="dfruit dry">🌰 Badam 10 pcs</div><div class="dfruit dry">🍇 Kismis 15 pcs</div>
+    </div>
 
     <div class="ml mlb">🌅 Dosa <span class="tag">3 ppl • 12 dosas</span></div>
     <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
-      <tr><td><span class="sn">1</span></td><td>Use leftover urad batter from Tue</td><td><span class="bn">None</span></td><td>—</td><td>Remaining batter</td><td>—</td></tr>
+      <tr><td><span class="sn">1</span></td><td>Use leftover urad batter from Tue — slightly more fermented, great taste</td><td><span class="bn">None</span></td><td>—</td><td>Remaining batter + 3g salt</td><td>—</td></tr>
       <tr><td><span class="sn">2</span></td><td>Heat tava, butter, pour, spread thin</td><td><span class="bb">Big</span></td><td><span class="fm">Med-High</span></td><td>5g butter per dosa</td><td class="tt">2 min each</td></tr>
-      <tr><td><span class="sn">3</span></td><td>Flip when golden. Repeat 12 dosas.</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">15 min</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Golden → flip. Repeat 12 dosas.</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">15 min</td></tr>
       <tr class="tot"><td></td><td colspan="4">TOTAL</td><td>15 min</td></tr>
     </tbody></table>
 
-    <!-- FEEDBACK: Dosa -->
-    <div class="fb-wrap" data-dish="fri_dosa">
-      <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Dosa<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
-      <div class="fb-body">
-        <div class="name-row"><label>Your name:</label><input type="text" class="name-input" placeholder="Enter your name" oninput="setName(this.value)"></div>
-        <div class="stars-row"><label>Rating:</label>
-          <span class="star" onclick="setRating('fri_dosa',1)">★</span><span class="star" onclick="setRating('fri_dosa',2)">★</span><span class="star" onclick="setRating('fri_dosa',3)">★</span><span class="star" onclick="setRating('fri_dosa',4)">★</span><span class="star" onclick="setRating('fri_dosa',5)">★</span>
-        </div>
-        <textarea class="fb-ta" placeholder="Fermented batter taste? Crispy?" oninput="setComment('fri_dosa',this.value)"></textarea>
-        <div class="fb-list"></div><div class="sync-status"></div>
-      </div>
-    </div>
-
     <div class="ml mll">🥣 Lunch + Dinner — Dal + Capsicum Corn Dry Veg <span class="tag">4 portions</span></div>
-    <div class="warn">💡 Dal on big burner, dry veg on small — run parallel!</div>
+    <div class="warn">💡 Dal on big burner, dry veg on small — run both parallel!</div>
 
     <div class="sh"><h4>Dal (Big Burner)</h4><span class="tb">⏱ 25 min</span></div>
     <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
-      <tr><td><span class="sn">1</span></td><td>Pressure cook dal + tomato + turmeric + salt + water</td><td><span class="bb">Big</span></td><td><span class="fh">High→Low</span></td><td>200g toor dal, 2 tomatoes, 4g turmeric, 5g salt, 600ml water — 3 whistles</td><td class="tt">12 min</td></tr>
+      <tr><td><span class="sn">1</span></td><td>Pressure cook dal + tomato + turmeric + salt + water — 3 whistles</td><td><span class="bb">Big</span></td><td><span class="fh">High→Low</span></td><td>200g toor dal, 2 tomatoes (Box 1), 4g turmeric, 5g salt, 600ml water</td><td class="tt">12 min</td></tr>
       <tr><td><span class="sn">2</span></td><td>Wait pressure drop. Mash lightly.</td><td><span class="bn">None</span></td><td>—</td><td>—</td><td class="tt">3 min</td></tr>
       <tr><td><span class="sn">3</span></td><td>Tadka: oil → mustard + jeera + curry leaves + garlic + dry chilli</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>15ml oil, 4g mustard, 4g jeera, 2 sprigs, 4 garlic, 2 chilli</td><td class="tt">2 min</td></tr>
-      <tr><td><span class="sn">4</span></td><td>Onion — golden</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>100g diced</td><td class="tt">4 min</td></tr>
+      <tr><td><span class="sn">4</span></td><td>Onion diced (Ziplock B) — golden</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>100g</td><td class="tt">4 min</td></tr>
       <tr><td><span class="sn">5</span></td><td>Chilli pwd + coriander pwd + tamarind paste</td><td><span class="bs">Small</span></td><td><span class="fl">Low</span></td><td>10g, 10g, 10g</td><td class="tt">1 min</td></tr>
-      <tr><td><span class="sn">6</span></td><td>Pour tadka into dal. Boil together. Salt check.</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">3 min</td></tr>
+      <tr><td><span class="sn">6</span></td><td>Pour tadka into dal. Boil. Salt check.</td><td><span class="bb">Big</span></td><td><span class="fm">Med</span></td><td>—</td><td class="tt">3 min</td></tr>
       <tr><td><span class="sn">7</span></td><td>10g ghee + coriander finish. Keep ¾ for dinner.</td><td><span class="bn">None</span></td><td>—</td><td>—</td><td>—</td></tr>
       <tr class="tot"><td></td><td colspan="4">TOTAL</td><td>25 min</td></tr>
     </tbody></table>
 
     <div class="sh"><h4>Capsicum + Corn Dry Veg (Small Burner — parallel)</h4><span class="tb">⏱ 12 min</span></div>
     <table><thead><tr><th>#</th><th>Action</th><th>Burner</th><th>Flame</th><th>Qty</th><th>Time</th></tr></thead><tbody>
-      <tr><td><span class="sn">1</span></td><td>Cut corn off cob</td><td><span class="bn">None</span></td><td>—</td><td>2 corn = ~250g kernels</td><td class="tt">3 min</td></tr>
-      <tr><td><span class="sn">2</span></td><td>Oil → mustard + jeera + curry leaves</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>15ml oil, 3g mustard, 3g jeera, 1 sprig</td><td class="tt">30 sec</td></tr>
-      <tr><td><span class="sn">3</span></td><td>Onion — light fry</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>80g diced</td><td class="tt">3 min</td></tr>
-      <tr><td><span class="sn">4</span></td><td>Capsicum — toss</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>100g (1 from stock)</td><td class="tt">2 min</td></tr>
-      <tr><td><span class="sn">5</span></td><td>Corn + spices + salt</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>250g corn, 5g chilli pwd, 5g coriander pwd, 2g turmeric, 5g salt</td><td class="tt">4 min</td></tr>
+      <tr><td><span class="sn">1</span></td><td>Cut corn off cob</td><td><span class="bn">None</span></td><td>—</td><td>2 corn → ~250g kernels (cut fresh Friday)</td><td class="tt">3 min</td></tr>
+      <tr><td><span class="sn">2</span></td><td>Oil → mustard + jeera + curry leaves</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>15ml, 3g, 3g, 1 sprig</td><td class="tt">30 sec</td></tr>
+      <tr><td><span class="sn">3</span></td><td>Onion — light fry</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>80g (Ziplock B last portion)</td><td class="tt">3 min</td></tr>
+      <tr><td><span class="sn">4</span></td><td>Capsicum (Ziplock D last) — toss</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>100g</td><td class="tt">2 min</td></tr>
+      <tr><td><span class="sn">5</span></td><td>Corn + chilli pwd + coriander pwd + turmeric + salt</td><td><span class="bs">Small</span></td><td><span class="fm">Med</span></td><td>250g corn, 5g, 5g, 2g, 5g</td><td class="tt">4 min</td></tr>
       <tr><td><span class="sn">6</span></td><td>½ lemon + coriander → off</td><td><span class="bn">None</span></td><td>—</td><td>—</td><td>—</td></tr>
       <tr class="tot"><td></td><td colspan="4">TOTAL (parallel with dal)</td><td>12 min</td></tr>
     </tbody></table>
@@ -697,76 +805,189 @@ tr.raw td{background:#fff8f0;font-size:11px;color:#b05000;font-style:italic}
       <tr><td>Dal</td><td>Big burner, med, 5 min + 50ml water, stir</td><td>5 min</td></tr>
       <tr><td>Dry veg</td><td>Small burner, med, 3 min toss</td><td>3 min</td></tr>
       <tr><td>Rice</td><td>300g + 720ml water, 2 whistles pressure cooker</td><td>15 min</td></tr>
-      <tr><td>Papad</td><td>Roast on flame</td><td>2 min</td></tr>
+      <tr><td>Papad</td><td>Roast on flame — 3 each</td><td>2 min</td></tr>
     </tbody></table>
 
-    <!-- FEEDBACK: Dal + Dry Veg -->
+    <div class="ml mldessert">🍉 Dessert <span class="tag">3 ppl</span></div>
+    <div class="dessert-row">
+      <div class="dfruit">🍌 Banana — 1 each</div>
+      <div class="dfruit wm">🍉 Watermelon — 150g each</div>
+    </div>
+
+    <div class="fb-wrap" data-dish="fri_dosa">
+      <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Dosa (Friday)<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
+      <div class="fb-body">
+        <div class="name-row"><label>Your name:</label><input type="text" class="name-input" placeholder="Enter your name" oninput="setName(this.value)"></div>
+        <div class="stars-row"><label>Rating:</label>
+          <span class="star" onclick="setRating('fri_dosa',1)">★</span><span class="star" onclick="setRating('fri_dosa',2)">★</span><span class="star" onclick="setRating('fri_dosa',3)">★</span><span class="star" onclick="setRating('fri_dosa',4)">★</span><span class="star" onclick="setRating('fri_dosa',5)">★</span>
+        </div>
+        <textarea class="fb-ta" placeholder="Extra fermented taste vs Tuesday?" oninput="setComment('fri_dosa',this.value)"></textarea>
+        <div class="fb-list"></div><div class="sync-status"></div>
+      </div>
+    </div>
     <div class="fb-wrap" data-dish="fri_dal_veg">
-      <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Dal + Dry Veg<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
+      <div class="fb-toggle" onclick="toggleFb(this)">💬 Feedback: Dal + Corn Dry Veg<span class="fb-badge">No reviews yet</span><span class="fb-avg"></span><span class="fb-arr">▼</span></div>
       <div class="fb-body">
         <div class="name-row"><label>Your name:</label><input type="text" class="name-input" placeholder="Enter your name" oninput="setName(this.value)"></div>
         <div class="stars-row"><label>Rating:</label>
           <span class="star" onclick="setRating('fri_dal_veg',1)">★</span><span class="star" onclick="setRating('fri_dal_veg',2)">★</span><span class="star" onclick="setRating('fri_dal_veg',3)">★</span><span class="star" onclick="setRating('fri_dal_veg',4)">★</span><span class="star" onclick="setRating('fri_dal_veg',5)">★</span>
         </div>
-        <textarea class="fb-ta" placeholder="Dal tangy enough? Corn & capsicum veg texture? Overall?" oninput="setComment('fri_dal_veg',this.value)"></textarea>
+        <textarea class="fb-ta" placeholder="Dal tangy? Corn texture? Capsicum crispy?" oninput="setComment('fri_dal_veg',this.value)"></textarea>
         <div class="fb-list"></div><div class="sync-status"></div>
       </div>
     </div>
   </div>
 </div>
 
-<!-- ============ SUMMARY ============ -->
+<!-- ============ FEEDBACK SUMMARY ============ -->
+<div class="day">
+  <div class="dh" onclick="toggleDay(this)"><h2>📊 Feedback Summary — Next Week Planning</h2><span class="arr">▼</span></div>
+  <div class="db">
+    <div class="info">All ratings + comments from family. Use this to plan next week's menu. Auto-updates from feedback.</div>
+    <div id="summary-content"><div class="sum-nodata">No feedback yet. Ratings will appear here as family rates each dish.</div></div>
+    <div style="margin-top:10px">
+      <div class="sh"><h4>📌 Next Week Notes</h4></div>
+      <textarea id="next-week-notes" class="fb-ta" placeholder="Write your next week planning notes here (e.g. 'Add more chilli to curry', 'Try fish next week', 'Biryani was perfect — keep recipe'). Saved automatically." style="min-height:80px" oninput="saveNotes(this.value)"></textarea>
+    </div>
+  </div>
+</div>
+
+<!-- ============ FINAL NOTES ============ -->
+<div class="day">
+  <div class="dh" onclick="toggleDay(this)"><h2>📝 Final Notes & Tips</h2><span class="arr">▼</span></div>
+  <div class="db">
+    <div class="note-grid">
+      <div class="note-item">
+        <h4>🥚 Egg Storage</h4>
+        <ul>
+          <li>Boiled eggs — keep unpeeled in fridge. Keeps 5 days.</li>
+          <li>Peel only when eating — stays fresh longer.</li>
+          <li>Always do peel test at 10 min before removing all eggs.</li>
+        </ul>
+      </div>
+      <div class="note-item">
+        <h4>🥬 Vegetable Storage</h4>
+        <ul>
+          <li>Cut vegetables — keep in airtight ziplock/box. Good 4–5 days.</li>
+          <li>Tomatoes and coriander — store separately, they release moisture.</li>
+          <li>Corn — cut fresh only on cooking day (Friday).</li>
+          <li>Label each box with use-day on Sunday.</li>
+        </ul>
+      </div>
+      <div class="note-item">
+        <h4>🍚 Reheat Rules</h4>
+        <ul>
+          <li>Always add water splash (30–50ml) when reheating rice dishes.</li>
+          <li>Cover the pan — steam reheats evenly, no dryness.</li>
+          <li>Low flame only — high flame will burn the bottom.</li>
+          <li>Stir once halfway. Total reheat time: 5–6 min max.</li>
+        </ul>
+      </div>
+      <div class="note-item">
+        <h4>🧄 Masala Tips</h4>
+        <ul>
+          <li>Oil separating from masala = masala is cooked. Never skip this.</li>
+          <li>Kashmiri chilli = color + mild heat. Use generously.</li>
+          <li>Cook onion fully golden before adding paste. No shortcuts.</li>
+          <li>GG paste lasts 7 days in fridge. Make once, use all week.</li>
+        </ul>
+      </div>
+      <div class="note-item">
+        <h4>🥛 Buttermilk</h4>
+        <ul>
+          <li>Made Sunday — stays 4 days in fridge.</li>
+          <li>Shake bottle before pouring.</li>
+          <li>Best had mid-morning or after lunch.</li>
+          <li>Add pinch of roasted cumin powder before drinking.</li>
+        </ul>
+      </div>
+      <div class="note-item">
+        <h4>🍌 Fruit & Dry Fruits</h4>
+        <ul>
+          <li>Badam + kismis — eat first thing morning, empty stomach or with milk.</li>
+          <li>Banana — best after meals, aids digestion.</li>
+          <li>Watermelon — eat alone, not mixed with other fruits.</li>
+          <li>Grapes — rinse well before eating.</li>
+        </ul>
+      </div>
+      <div class="note-item">
+        <h4>🍞 Batter Tips</h4>
+        <ul>
+          <li>Idli batter — ferment 8–10 hrs. Don't stir too much after ferment.</li>
+          <li>Neer dosa batter (ground rice) — use same day. Don't ferment.</li>
+          <li>Urad dosa batter — overnight ferment = crispy, slight sour taste.</li>
+          <li>Always add salt just before cooking, not while grinding.</li>
+        </ul>
+      </div>
+      <div class="note-item">
+        <h4>⏱ Time Saving Rules</h4>
+        <ul>
+          <li>Always use both burners — one for rice/dal, one for masala.</li>
+          <li>Soak rice 20 min before cooking starts.</li>
+          <li>Sunday prep = weekday peace. Don't skip any Sunday prep step.</li>
+          <li>Reheat is always small burner + low flame + water splash.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ WEEKLY TIME SUMMARY ============ -->
 <div class="day">
   <div class="dh" onclick="toggleDay(this)"><h2>⏱ Weekly Time Summary</h2><span class="arr">▼</span></div>
   <div class="db">
-    <table><thead><tr><th>Day</th><th>Cook</th><th>Active Time</th><th>Evening</th></tr></thead><tbody>
-      <tr><td>Sunday</td><td>Chicken curry (big batch)</td><td>~80 min</td><td>Rest</td></tr>
-      <tr><td>Monday</td><td>Idli steam only</td><td>15 min</td><td>Reheat 6 min</td></tr>
-      <tr><td>Tuesday</td><td>Urad dosa + veg pulao</td><td>20 + 25 min</td><td>Reheat 5 min</td></tr>
-      <tr><td>Wednesday</td><td>Neer dosa + tomato rice</td><td>15 + 16 min parallel</td><td>Reheat 5 min</td></tr>
-      <tr><td>Thursday</td><td>Paddu + biryani</td><td>20 + 45 min</td><td>Reheat 6 min</td></tr>
-      <tr><td>Friday</td><td>Dosa + dal + dry veg</td><td>15 + 25 min parallel</td><td>Reheat 8 min</td></tr>
+    <table><thead><tr><th>Day</th><th>Cook</th><th>Active Time</th><th>Evening Reheat</th></tr></thead><tbody>
+      <tr><td>Sunday</td><td>Prep (60 min) + Chicken curry</td><td>~2 hrs total</td><td>Rest</td></tr>
+      <tr><td>Monday</td><td>Idli steam only</td><td>15 min</td><td>6 min</td></tr>
+      <tr><td>Tuesday</td><td>Urad dosa + veg pulao</td><td>20 + 25 min</td><td>5 min</td></tr>
+      <tr><td>Wednesday</td><td>Neer dosa + tomato rice</td><td>15 + 16 min parallel</td><td>5 min</td></tr>
+      <tr><td>Thursday</td><td>Paddu + biryani</td><td>20 + 45 min</td><td>6 min</td></tr>
+      <tr><td>Friday</td><td>Dosa + dal + dry veg</td><td>15 + 25 min parallel</td><td>8 min</td></tr>
     </tbody></table>
   </div>
 </div>
 
 <script>
-// ─── CONFIG — Replace these with your JSONBin values ───
-const BIN_ID  = 'YOUR_BIN_ID';
-const API_KEY = 'YOUR_API_KEY';
+// ─── CONFIG ───
+const BIN_ID  = '69e4946aaaba88219715399e';
+const API_KEY = '$2a$10$e/qzkrAMt3t5goFP4nwnG.7r6ym.tngPcvSxErCSbj6Tc5gPxALqS';
 const CONFIGURED = !BIN_ID.startsWith('YOUR');
 
-// ─── STATE ───
-const STATE = {
-  name: '',
-  feedback: {}  // dishId -> { personName -> { rating, comment, ts } }
+const DISH_NAMES = {
+  sun_chicken_curry: 'Chicken Curry (Sunday)',
+  mon_idli: 'Idli (Monday)',
+  mon_curry_reheat: 'Chicken Curry Reheat (Monday)',
+  tue_urad_dosa: 'Urad Dosa (Tuesday)',
+  tue_veg_pulao: 'Veg Pulao (Tuesday)',
+  wed_neer_dosa: 'Neer Dosa (Wednesday)',
+  wed_tomato_rice: 'Tomato Rice (Wednesday)',
+  thu_paddu: 'Paddu (Thursday)',
+  thu_biryani: 'Biryani (Thursday)',
+  fri_dosa: 'Dosa (Friday)',
+  fri_dal_veg: 'Dal + Corn Veg (Friday)'
 };
+
+const STATE = { name: '', feedback: {} };
 let syncTimer = null;
 const commentTimers = {};
 
-// ─── INIT ───
 window.addEventListener('load', async () => {
-  // Load name
   STATE.name = localStorage.getItem('mpn') || '';
-
-  // Load feedback from localStorage first (instant, no refresh loss)
   try {
     const local = localStorage.getItem('mpf');
     if (local) STATE.feedback = JSON.parse(local);
   } catch(e) {}
-
-  // Then sync from JSONBin if configured (may have newer data from family)
+  const notes = localStorage.getItem('mpnotes') || '';
+  const notesEl = document.getElementById('next-week-notes');
+  if (notesEl) notesEl.value = notes;
   if (CONFIGURED) {
     await loadFromBin();
     updateSetupBanner(true);
-  } else {
-    updateSetupBanner(false);
   }
-
   renderAll();
+  renderSummary();
 });
 
-// ─── JSONBIN ───
 async function loadFromBin() {
   try {
     const res = await fetch(`https://api.jsonbin.io/v3/b/${BIN_ID}/latest`, {
@@ -775,20 +996,16 @@ async function loadFromBin() {
     if (!res.ok) return;
     const data = await res.json();
     if (!data || !data.dishes) return;
-
-    // Merge: keep newer entry per person per dish
     for (const dish in data.dishes) {
       if (!STATE.feedback[dish]) STATE.feedback[dish] = {};
       for (const person in data.dishes[dish]) {
-        const binTs  = data.dishes[dish][person].ts || 0;
-        const locTs  = STATE.feedback[dish][person]?.ts || 0;
-        if (binTs >= locTs) {
-          STATE.feedback[dish][person] = data.dishes[dish][person];
-        }
+        const binTs = data.dishes[dish][person].ts || 0;
+        const locTs = STATE.feedback[dish]?.[person]?.ts || 0;
+        if (binTs >= locTs) STATE.feedback[dish][person] = data.dishes[dish][person];
       }
     }
     saveLocal();
-  } catch(e) { console.log('Bin load failed:', e); }
+  } catch(e) {}
 }
 
 async function saveToBin() {
@@ -799,22 +1016,23 @@ async function saveToBin() {
       headers: { 'Content-Type': 'application/json', 'X-Master-Key': API_KEY },
       body: JSON.stringify({ dishes: STATE.feedback })
     });
-    showSyncStatus('✓ Synced to cloud', 'sync-ok');
+    showSyncStatus('✓ Synced', 'sync-ok');
   } catch(e) {
-    showSyncStatus('⚠ Cloud sync failed (saved locally)', 'sync-err');
+    showSyncStatus('⚠ Saved locally', 'sync-err');
   }
 }
 
-// ─── LOCAL STORAGE ───
 function saveLocal() {
   try { localStorage.setItem('mpf', JSON.stringify(STATE.feedback)); } catch(e) {}
 }
 
-// ─── USER ACTIONS ───
+function saveNotes(val) {
+  try { localStorage.setItem('mpnotes', val); } catch(e) {}
+}
+
 function setName(val) {
   STATE.name = val.trim();
   try { localStorage.setItem('mpn', STATE.name); } catch(e) {}
-  // Update all name inputs
   document.querySelectorAll('.name-input').forEach(el => {
     if (document.activeElement !== el) el.value = STATE.name;
   });
@@ -822,16 +1040,15 @@ function setName(val) {
 }
 
 function setRating(dishId, rating) {
-  if (!STATE.name) {
-    alert('Please enter your name first (at the top of the feedback box).');
-    return;
-  }
+  if (!STATE.name) { alert('Please enter your name first.'); return; }
   ensureDish(dishId);
   STATE.feedback[dishId][STATE.name].rating = rating;
   STATE.feedback[dishId][STATE.name].ts = Date.now();
   saveLocal();
-  scheduleBinSync();
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(saveToBin, 1500);
   renderDish(dishId);
+  renderSummary();
 }
 
 function setComment(dishId, text) {
@@ -839,10 +1056,9 @@ function setComment(dishId, text) {
   ensureDish(dishId);
   STATE.feedback[dishId][STATE.name].comment = text;
   STATE.feedback[dishId][STATE.name].ts = Date.now();
-  saveLocal(); // instant local save — no refresh loss
-  // Debounce cloud sync
+  saveLocal();
   clearTimeout(commentTimers[dishId]);
-  commentTimers[dishId] = setTimeout(saveToBin, 2500);
+  commentTimers[dishId] = setTimeout(() => { saveToBin(); renderSummary(); }, 2500);
 }
 
 function ensureDish(dishId) {
@@ -850,95 +1066,101 @@ function ensureDish(dishId) {
   if (!STATE.feedback[dishId][STATE.name]) STATE.feedback[dishId][STATE.name] = {};
 }
 
-function scheduleBinSync() {
-  clearTimeout(syncTimer);
-  syncTimer = setTimeout(saveToBin, 1500);
-}
-
-// ─── RENDER ───
 function renderAll() {
   document.querySelectorAll('.name-input').forEach(el => {
     if (document.activeElement !== el) el.value = STATE.name;
   });
-  document.querySelectorAll('.fb-wrap[data-dish]').forEach(el => {
-    renderDish(el.dataset.dish);
-  });
+  document.querySelectorAll('.fb-wrap[data-dish]').forEach(el => renderDish(el.dataset.dish));
 }
 
 function renderDish(dishId) {
   const wrap = document.querySelector(`.fb-wrap[data-dish="${dishId}"]`);
   if (!wrap) return;
-
   const dishData = STATE.feedback[dishId] || {};
   const people = Object.keys(dishData).filter(p => dishData[p].rating || dishData[p].comment);
-
-  // Badge
   const badge = wrap.querySelector('.fb-badge');
   if (badge) badge.textContent = people.length ? `${people.length} review${people.length > 1 ? 's' : ''}` : 'No reviews yet';
-
-  // Avg stars
   const ratings = people.map(p => dishData[p].rating).filter(Boolean);
-  const avg = ratings.length ? (ratings.reduce((a,b) => a+b, 0) / ratings.length).toFixed(1) : '';
+  const avg = ratings.length ? (ratings.reduce((a,b)=>a+b,0)/ratings.length).toFixed(1) : '';
   const avgEl = wrap.querySelector('.fb-avg');
   if (avgEl) avgEl.textContent = avg ? `⭐ ${avg}` : '';
-
-  // My stars
   const myRating = dishData[STATE.name]?.rating || 0;
-  wrap.querySelectorAll('.star').forEach((s, i) => {
-    s.classList.toggle('active', i < myRating);
-  });
-
-  // My textarea (only if not focused)
+  wrap.querySelectorAll('.star').forEach((s,i) => s.classList.toggle('active', i < myRating));
   const ta = wrap.querySelector('textarea');
-  if (ta && document.activeElement !== ta) {
-    ta.value = dishData[STATE.name]?.comment || '';
-  }
-
-  // All comments list
+  if (ta && document.activeElement !== ta) ta.value = dishData[STATE.name]?.comment || '';
   const list = wrap.querySelector('.fb-list');
   if (!list) return;
-  if (people.length === 0) {
-    list.innerHTML = '<div class="fb-empty">No feedback yet. Be the first!</div>';
-    return;
-  }
+  if (!people.length) { list.innerHTML = '<div class="fb-empty">No feedback yet. Be the first!</div>'; return; }
   list.innerHTML = people.map(p => {
     const d = dishData[p];
-    const stars = d.rating ? ('★'.repeat(d.rating) + '☆'.repeat(5 - d.rating)) : '☆☆☆☆☆';
-    return `
-      <div class="fb-item${p === STATE.name ? ' mine' : ''}">
-        <div class="fb-item-hd">
-          <span class="fb-person">${escHtml(p)}${p === STATE.name ? ' (you)' : ''}</span>
-          <span class="fb-item-stars">${stars}</span>
-        </div>
-        ${d.comment ? `<div class="fb-item-comment">${escHtml(d.comment)}</div>` : ''}
-      </div>`;
+    const stars = d.rating ? ('★'.repeat(d.rating)+'☆'.repeat(5-d.rating)) : '☆☆☆☆☆';
+    return `<div class="fb-item${p===STATE.name?' mine':''}">
+      <div class="fb-item-hd"><span class="fb-person">${esc(p)}${p===STATE.name?' (you)':''}</span><span class="fb-item-stars">${stars}</span></div>
+      ${d.comment?`<div class="fb-item-comment">${esc(d.comment)}</div>`:''}
+    </div>`;
+  }).join('');
+}
+
+function renderSummary() {
+  const el = document.getElementById('summary-content');
+  if (!el) return;
+  const allDishes = Object.keys(DISH_NAMES);
+  const withData = allDishes.filter(id => {
+    const d = STATE.feedback[id] || {};
+    return Object.keys(d).some(p => d[p].rating || d[p].comment);
+  });
+  if (!withData.length) {
+    el.innerHTML = '<div class="sum-nodata">No feedback yet. Ratings appear here as family rates dishes.</div>';
+    return;
+  }
+  // Sort by avg rating ascending (lowest first = needs improvement)
+  const scored = withData.map(id => {
+    const d = STATE.feedback[id] || {};
+    const people = Object.keys(d).filter(p => d[p].rating);
+    const avg = people.length ? people.reduce((a,p)=>a+(d[p].rating||0),0)/people.length : 0;
+    return { id, avg, people: Object.keys(d).filter(p=>d[p].rating||d[p].comment) };
+  }).sort((a,b)=>a.avg-b.avg);
+
+  el.innerHTML = scored.map(({id, avg, people}) => {
+    const d = STATE.feedback[id] || {};
+    const starsFull = avg ? Math.round(avg) : 0;
+    const starsStr = avg ? ('★'.repeat(starsFull)+'☆'.repeat(5-starsFull)) : '—';
+    const comments = people.filter(p=>d[p]?.comment).map(p=>`<span><b>${esc(p)}:</b> ${esc(d[p].comment)}</span>`).join('');
+    const suggestion = avg < 3 ? `⚠ Needs improvement next week — check comments above` :
+                       avg < 4 ? `✅ Good — small tweaks possible` :
+                       avg >= 4 ? `🌟 Keep this recipe — family loved it!` : '';
+    return `<div class="sum-dish">
+      <div class="sum-hd">
+        <span class="sum-name">${DISH_NAMES[id]}</span>
+        <span><span class="sum-stars">${starsStr}</span><span class="sum-avg">${avg?avg.toFixed(1)+'/5':''}</span></span>
+      </div>
+      ${comments?`<div class="sum-comments">${comments}</div>`:''}
+      ${suggestion?`<div class="sum-suggest">${suggestion}</div>`:''}
+    </div>`;
   }).join('');
 }
 
 function showSyncStatus(msg, cls) {
   document.querySelectorAll('.sync-status').forEach(el => {
-    el.textContent = msg;
-    el.className = 'sync-status ' + cls;
-    setTimeout(() => { el.textContent = ''; el.className = 'sync-status'; }, 4000);
+    el.textContent = msg; el.className = 'sync-status ' + cls;
+    setTimeout(() => { el.textContent=''; el.className='sync-status'; }, 4000);
   });
 }
 
-function escHtml(s) {
+function esc(s) {
   return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 }
 
-// ─── UI TOGGLE ───
-function toggleFb(headerEl) {
-  const body = headerEl.nextElementSibling;
+function toggleFb(h) {
+  const body = h.nextElementSibling;
   const isOpen = body.style.display === 'block';
   body.style.display = isOpen ? 'none' : 'block';
-  const arr = headerEl.querySelector('.fb-arr');
+  const arr = h.querySelector('.fb-arr');
   if (arr) arr.textContent = isOpen ? '▼' : '▲';
-  if (!isOpen) {
-    // Refresh data from bin when opening
-    if (CONFIGURED) loadFromBin().then(() => {
-      const wrap = headerEl.closest('.fb-wrap');
-      if (wrap) renderDish(wrap.dataset.dish);
+  if (!isOpen && CONFIGURED) {
+    loadFromBin().then(() => {
+      const wrap = h.closest('.fb-wrap');
+      if (wrap) { renderDish(wrap.dataset.dish); renderSummary(); }
     });
   }
 }
@@ -948,13 +1170,13 @@ function toggleDay(el) {
   el.nextElementSibling.classList.toggle('show');
 }
 
-function updateSetupBanner(isConfigured) {
-  const banner = document.getElementById('setup-banner');
-  if (!banner) return;
-  if (isConfigured) {
-    banner.className = 'setup-done';
-    banner.innerHTML = '<h3>✅ Cloud sync active — feedback shared with family in real time!</h3>';
-    setTimeout(() => { banner.style.display = 'none'; }, 4000);
+function updateSetupBanner(ok) {
+  const b = document.getElementById('setup-banner');
+  if (!b) return;
+  if (ok) {
+    b.className = 'setup-done';
+    b.innerHTML = '<h3>✅ Cloud sync active — family feedback shared in real time!</h3>';
+    setTimeout(() => { b.style.display = 'none'; }, 4000);
   }
 }
 </script>
